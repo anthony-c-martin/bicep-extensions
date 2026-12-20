@@ -282,7 +282,7 @@
     {
       "id": "fabric",
       "displayName": "Microsoft Fabric",
-      "description": "Manage Microsoft Fabric workspaces, lakehouses, notebooks and other Fabric items.",
+      "description": "Manage Microsoft Fabric workspaces, lakehouses, notebooks, Data Factory pipelines and copy jobs.",
       "communityContributed": true,
       "repository": "https://github.com/anthony-c-martin/bicep-ext-fabric",
       "artifact": "ghcr.io/anthony-c-martin/bicep-ext-fabric",
@@ -302,7 +302,7 @@
         },
         {
           "title": "Medallion lakehouse",
-          "description": "Bronze, silver and gold lakehouses with an ingestion pipeline and a warehouse.",
+          "description": "Copy Azure SQL data into a bronze lakehouse with a Data Factory pipeline. The daily schedule is disabled by default.",
           "url": "https://github.com/anthony-c-martin/bicep-ext-fabric/blob/main/samples/medallion-lakehouse/main.bicep"
         },
         {

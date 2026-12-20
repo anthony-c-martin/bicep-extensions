@@ -1,217 +1,226 @@
 {
   "id": "fabric",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "artifact": "ghcr.io/anthony-c-martin/bicep-ext-fabric",
-  "digest": "sha256:83010d7d60229f909c2861a931ca3f28217e3ad7f63062a9e8130cb8d198cc3e",
-  "extractedAt": "2026-12-20T08:45:39.080Z",
+  "digest": "sha256:4b5814b06c035fad10e0043688389da1840ac625ff9f3c78414892e5432d627b",
+  "extractedAt": "2026-12-20T15:37:30.610Z",
   "settings": {
     "name": "fabric",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "isSingleton": true,
     "isPreview": false,
     "isDeprecated": false,
     "configurationType": {
-      "$ref": "types.json#/490"
+      "$ref": "types.json#/523"
     }
   },
   "resources": {
     "AnomalyDetector": {
-      "$ref": "types.json#/216"
+      "$ref": "types.json#/253"
     },
     "ApacheAirflowJob": {
-      "$ref": "types.json#/218"
+      "$ref": "types.json#/255"
     },
     "Connection": {
-      "$ref": "types.json#/58"
+      "$ref": "types.json#/59"
     },
     "ConnectionRoleAssignment": {
-      "$ref": "types.json#/71"
+      "$ref": "types.json#/72"
     },
     "CopyJob": {
-      "$ref": "types.json#/220"
-    },
-    "CosmosDBDatabase": {
-      "$ref": "types.json#/222"
-    },
-    "Dashboard": {
-      "$ref": "types.json#/306"
-    },
-    "DataAgent": {
-      "$ref": "types.json#/224"
-    },
-    "Dataflow": {
-      "$ref": "types.json#/226"
-    },
-    "Datamart": {
-      "$ref": "types.json#/308"
-    },
-    "DataPipeline": {
-      "$ref": "types.json#/228"
-    },
-    "DeploymentPipeline": {
-      "$ref": "types.json#/75"
-    },
-    "DeploymentPipelineRoleAssignment": {
-      "$ref": "types.json#/85"
-    },
-    "DigitalTwinBuilder": {
-      "$ref": "types.json#/230"
-    },
-    "DigitalTwinBuilderFlow": {
-      "$ref": "types.json#/93"
-    },
-    "Domain": {
-      "$ref": "types.json#/95"
-    },
-    "DomainRoleAssignments": {
       "$ref": "types.json#/108"
     },
-    "DomainWorkspaceAssignment": {
-      "$ref": "types.json#/110"
+    "CosmosDBDatabase": {
+      "$ref": "types.json#/257"
     },
-    "Environment": {
-      "$ref": "types.json#/123"
+    "Dashboard": {
+      "$ref": "types.json#/339"
     },
-    "Eventhouse": {
+    "DataAgent": {
+      "$ref": "types.json#/259"
+    },
+    "DataBuildToolJob": {
+      "$ref": "types.json#/78"
+    },
+    "Dataflow": {
+      "$ref": "types.json#/261"
+    },
+    "Datamart": {
+      "$ref": "types.json#/341"
+    },
+    "DataPipeline": {
+      "$ref": "types.json#/97"
+    },
+    "DeploymentPipeline": {
+      "$ref": "types.json#/112"
+    },
+    "DeploymentPipelineRoleAssignment": {
+      "$ref": "types.json#/122"
+    },
+    "DigitalTwinBuilder": {
+      "$ref": "types.json#/263"
+    },
+    "DigitalTwinBuilderFlow": {
       "$ref": "types.json#/126"
     },
-    "Eventstream": {
-      "$ref": "types.json#/232"
+    "Domain": {
+      "$ref": "types.json#/128"
     },
-    "ExternalDataShare": {
-      "$ref": "types.json#/140"
+    "DomainRoleAssignments": {
+      "$ref": "types.json#/141"
     },
-    "Folder": {
-      "$ref": "types.json#/142"
+    "DomainWorkspaceAssignment": {
+      "$ref": "types.json#/143"
     },
-    "Gateway": {
+    "Environment": {
       "$ref": "types.json#/156"
     },
+    "Eventhouse": {
+      "$ref": "types.json#/159"
+    },
+    "Eventstream": {
+      "$ref": "types.json#/265"
+    },
+    "ExternalDataShare": {
+      "$ref": "types.json#/173"
+    },
+    "Folder": {
+      "$ref": "types.json#/175"
+    },
+    "Gateway": {
+      "$ref": "types.json#/187"
+    },
     "GatewayRoleAssignment": {
-      "$ref": "types.json#/162"
+      "$ref": "types.json#/193"
     },
     "GraphQLApi": {
-      "$ref": "types.json#/234"
+      "$ref": "types.json#/267"
     },
-    "ItemJobScheduler": {
-      "$ref": "types.json#/192"
+    "ItemConnections": {
+      "$ref": "types.json#/197"
     },
-    "KQLDashboard": {
-      "$ref": "types.json#/236"
-    },
-    "KQLDatabase": {
+    "ItemJob": {
       "$ref": "types.json#/199"
     },
+    "ItemJobScheduler": {
+      "$ref": "types.json#/229"
+    },
+    "KQLDashboard": {
+      "$ref": "types.json#/269"
+    },
+    "KQLDatabase": {
+      "$ref": "types.json#/236"
+    },
     "KQLQueryset": {
-      "$ref": "types.json#/238"
+      "$ref": "types.json#/271"
     },
     "Lakehouse": {
-      "$ref": "types.json#/242"
+      "$ref": "types.json#/275"
     },
     "Map": {
-      "$ref": "types.json#/244"
+      "$ref": "types.json#/277"
     },
     "MirroredCatalog": {
-      "$ref": "types.json#/204"
+      "$ref": "types.json#/241"
     },
     "MirroredDatabase": {
-      "$ref": "types.json#/202"
+      "$ref": "types.json#/239"
     },
     "MirroredWarehouse": {
-      "$ref": "types.json#/310"
+      "$ref": "types.json#/343"
     },
     "MLExperiment": {
-      "$ref": "types.json#/246"
+      "$ref": "types.json#/279"
     },
     "MLModel": {
-      "$ref": "types.json#/248"
+      "$ref": "types.json#/281"
     },
     "MountedDataFactory": {
-      "$ref": "types.json#/250"
+      "$ref": "types.json#/283"
     },
     "Notebook": {
-      "$ref": "types.json#/252"
+      "$ref": "types.json#/285"
     },
     "OneLakeDataAccessSecurity": {
-      "$ref": "types.json#/304"
+      "$ref": "types.json#/337"
     },
     "Ontology": {
-      "$ref": "types.json#/254"
+      "$ref": "types.json#/287"
     },
     "OperationsAgent": {
-      "$ref": "types.json#/206"
+      "$ref": "types.json#/243"
     },
     "PaginatedReport": {
-      "$ref": "types.json#/256"
+      "$ref": "types.json#/289"
     },
     "Reflex": {
-      "$ref": "types.json#/258"
+      "$ref": "types.json#/291"
     },
     "Report": {
-      "$ref": "types.json#/260"
+      "$ref": "types.json#/293"
     },
     "SemanticModel": {
-      "$ref": "types.json#/262"
+      "$ref": "types.json#/295"
     },
     "Shortcut": {
-      "$ref": "types.json#/328"
+      "$ref": "types.json#/361"
     },
     "SparkCustomPool": {
-      "$ref": "types.json#/342"
+      "$ref": "types.json#/375"
     },
     "SparkEnvironmentSettings": {
-      "$ref": "types.json#/354"
+      "$ref": "types.json#/387"
     },
     "SparkJobDefinition": {
-      "$ref": "types.json#/356"
+      "$ref": "types.json#/389"
     },
     "SparkWorkspaceSettings": {
-      "$ref": "types.json#/369"
+      "$ref": "types.json#/402"
     },
     "SQLDatabase": {
-      "$ref": "types.json#/377"
-    },
-    "Tag": {
-      "$ref": "types.json#/383"
-    },
-    "TenantSetting": {
-      "$ref": "types.json#/400"
-    },
-    "VariableLibrary": {
-      "$ref": "types.json#/208"
-    },
-    "Warehouse": {
-      "$ref": "types.json#/407"
-    },
-    "WarehouseSnapshot": {
       "$ref": "types.json#/410"
     },
-    "WarehouseSqlAuditSettings": {
+    "Tag": {
       "$ref": "types.json#/416"
     },
+    "TenantSetting": {
+      "$ref": "types.json#/433"
+    },
+    "VariableLibrary": {
+      "$ref": "types.json#/245"
+    },
+    "Warehouse": {
+      "$ref": "types.json#/440"
+    },
+    "WarehouseSnapshot": {
+      "$ref": "types.json#/443"
+    },
+    "WarehouseSqlAuditSettings": {
+      "$ref": "types.json#/449"
+    },
     "Workspace": {
-      "$ref": "types.json#/214"
+      "$ref": "types.json#/251"
     },
     "WorkspaceGit": {
-      "$ref": "types.json#/437"
+      "$ref": "types.json#/470"
     },
     "WorkspaceGitOutboundPolicy": {
-      "$ref": "types.json#/442"
-    },
-    "WorkspaceManagedPrivateEndpoint": {
-      "$ref": "types.json#/458"
-    },
-    "WorkspaceNetworkCommunicationPolicy": {
-      "$ref": "types.json#/464"
-    },
-    "WorkspaceOutboundCloudConnectionRules": {
       "$ref": "types.json#/475"
     },
+    "WorkspaceManagedPrivateEndpoint": {
+      "$ref": "types.json#/491"
+    },
+    "WorkspaceNetworkCommunicationPolicy": {
+      "$ref": "types.json#/497"
+    },
+    "WorkspaceOutboundCloudConnectionRules": {
+      "$ref": "types.json#/508"
+    },
     "WorkspaceOutboundGatewayRules": {
-      "$ref": "types.json#/482"
+      "$ref": "types.json#/515"
     },
     "WorkspaceRoleAssignment": {
-      "$ref": "types.json#/489"
+      "$ref": "types.json#/522"
     }
   },
   "resourceFunctions": {},
@@ -420,15 +429,15 @@
             "type": {
               "$ref": "#/0"
             },
-            "flags": 1,
-            "description": "The creation method used to create the connection"
+            "flags": 0,
+            "description": "Required for creation only. Omit for updates: Fabric does not return or update the creation method."
           },
           "parameters": {
             "type": {
               "$ref": "#/24"
             },
             "flags": 0,
-            "description": "The connection parameters"
+            "description": "Creation-only connection parameters. Omit for updates: Fabric does not return or update them."
           },
           "path": {
             "type": {
@@ -476,6 +485,10 @@
         "value": "WorkspaceIdentity"
       },
       {
+        "$type": "StringLiteralType",
+        "value": "OAuth2"
+      },
+      {
         "$type": "UnionType",
         "elements": [
           {
@@ -504,6 +517,9 @@
           },
           {
             "$ref": "#/34"
+          },
+          {
+            "$ref": "#/35"
           }
         ]
       },
@@ -523,13 +539,13 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/36"
-          },
-          {
             "$ref": "#/37"
           },
           {
             "$ref": "#/38"
+          },
+          {
+            "$ref": "#/39"
           }
         ]
       },
@@ -540,7 +556,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/39"
+            "$ref": "#/40"
           }
         ]
       },
@@ -568,9 +584,6 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/41"
-          },
-          {
             "$ref": "#/42"
           },
           {
@@ -581,6 +594,9 @@
           },
           {
             "$ref": "#/45"
+          },
+          {
+            "$ref": "#/46"
           }
         ]
       },
@@ -591,7 +607,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/46"
+            "$ref": "#/47"
           }
         ]
       },
@@ -639,14 +655,14 @@
           },
           "password": {
             "type": {
-              "$ref": "#/48"
+              "$ref": "#/49"
             },
-            "flags": 0,
+            "flags": 4,
             "description": "The password"
           },
           "passwordReference": {
             "type": {
-              "$ref": "#/49"
+              "$ref": "#/50"
             },
             "flags": 0,
             "description": "The Key Vault reference for the password secret"
@@ -659,14 +675,14 @@
         "properties": {
           "key": {
             "type": {
-              "$ref": "#/48"
+              "$ref": "#/49"
             },
-            "flags": 0,
+            "flags": 4,
             "description": "The key"
           },
           "keyReference": {
             "type": {
-              "$ref": "#/49"
+              "$ref": "#/50"
             },
             "flags": 0,
             "description": "The Key Vault reference for the key secret"
@@ -686,16 +702,16 @@
           },
           "privateKey": {
             "type": {
-              "$ref": "#/48"
+              "$ref": "#/49"
             },
-            "flags": 1,
+            "flags": 5,
             "description": "The private key based on the PKCS #8 standard"
           },
           "passphrase": {
             "type": {
-              "$ref": "#/48"
+              "$ref": "#/49"
             },
-            "flags": 0,
+            "flags": 4,
             "description": "The passphrase for the private key if it is encrypted"
           }
         }
@@ -720,14 +736,14 @@
           },
           "clientSecret": {
             "type": {
-              "$ref": "#/48"
+              "$ref": "#/49"
             },
-            "flags": 0,
+            "flags": 4,
             "description": "The client secret"
           },
           "clientSecretReference": {
             "type": {
-              "$ref": "#/49"
+              "$ref": "#/50"
             },
             "flags": 0,
             "description": "The Key Vault reference for the client secret"
@@ -740,14 +756,14 @@
         "properties": {
           "token": {
             "type": {
-              "$ref": "#/48"
+              "$ref": "#/49"
             },
-            "flags": 0,
+            "flags": 4,
             "description": "The token"
           },
           "tokenReference": {
             "type": {
-              "$ref": "#/49"
+              "$ref": "#/50"
             },
             "flags": 0,
             "description": "The Key Vault reference for the SAS token secret"
@@ -767,9 +783,9 @@
           },
           "password": {
             "type": {
-              "$ref": "#/48"
+              "$ref": "#/49"
             },
-            "flags": 1,
+            "flags": 5,
             "description": "The password"
           }
         }
@@ -780,21 +796,21 @@
         "properties": {
           "credentialType": {
             "type": {
-              "$ref": "#/35"
+              "$ref": "#/36"
             },
             "flags": 1,
-            "description": "The credential type"
+            "description": "The credential type. OAuth2 is supported only when reading an existing connection."
           },
           "connectionEncryption": {
             "type": {
-              "$ref": "#/40"
+              "$ref": "#/41"
             },
             "flags": 0,
             "description": "The connection encryption type. Defaults to NotEncrypted"
           },
           "singleSignOnType": {
             "type": {
-              "$ref": "#/47"
+              "$ref": "#/48"
             },
             "flags": 0,
             "description": "The single sign-on type. Defaults to None"
@@ -808,44 +824,44 @@
           },
           "basic": {
             "type": {
-              "$ref": "#/50"
+              "$ref": "#/51"
             },
-            "flags": 0,
+            "flags": 4,
             "description": "The basic credentials. Required when credentialType is Basic"
           },
           "key": {
             "type": {
-              "$ref": "#/51"
+              "$ref": "#/52"
             },
-            "flags": 0,
+            "flags": 4,
             "description": "The key credentials. Required when credentialType is Key"
           },
           "keyPair": {
             "type": {
-              "$ref": "#/52"
+              "$ref": "#/53"
             },
-            "flags": 0,
+            "flags": 4,
             "description": "The key pair credentials. Required when credentialType is KeyPair"
           },
           "servicePrincipal": {
             "type": {
-              "$ref": "#/53"
+              "$ref": "#/54"
             },
-            "flags": 0,
+            "flags": 4,
             "description": "The service principal credentials. Required when credentialType is ServicePrincipal"
           },
           "sharedAccessSignature": {
             "type": {
-              "$ref": "#/54"
+              "$ref": "#/55"
             },
-            "flags": 0,
+            "flags": 4,
             "description": "The shared access signature credentials. Required when credentialType is SharedAccessSignature"
           },
           "windows": {
             "type": {
-              "$ref": "#/55"
+              "$ref": "#/56"
             },
-            "flags": 0,
+            "flags": 4,
             "description": "The Windows credentials. Required when credentialType is Windows"
           }
         }
@@ -859,7 +875,7 @@
               "$ref": "#/0"
             },
             "flags": 1,
-            "description": "The Connection display name"
+            "description": "Connection display name. Must be unique within the connectivity type and, for virtual network connections, gateway."
           },
           "connectivityType": {
             "type": {
@@ -894,7 +910,7 @@
               "$ref": "#/12"
             },
             "flags": 0,
-            "description": "Allow this connection to be used with items that allow user-controlled code such as Notebook. Not applicable when connectivityType is VirtualNetworkGateway"
+            "description": "Allow use with items containing user-controlled code such as notebooks. Cloud connections only; cannot change after creation."
           },
           "connectionDetails": {
             "type": {
@@ -905,7 +921,7 @@
           },
           "credentialDetails": {
             "type": {
-              "$ref": "#/56"
+              "$ref": "#/57"
             },
             "flags": 1,
             "description": "The Connection credential details"
@@ -923,7 +939,7 @@
         "$type": "ResourceType",
         "name": "Connection",
         "body": {
-          "$ref": "#/57"
+          "$ref": "#/58"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -952,9 +968,6 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/59"
-          },
-          {
             "$ref": "#/60"
           },
           {
@@ -965,6 +978,9 @@
           },
           {
             "$ref": "#/63"
+          },
+          {
+            "$ref": "#/64"
           }
         ]
       },
@@ -981,7 +997,7 @@
           },
           "type": {
             "type": {
-              "$ref": "#/64"
+              "$ref": "#/65"
             },
             "flags": 1,
             "description": "The type of the principal"
@@ -1004,13 +1020,13 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/66"
-          },
-          {
             "$ref": "#/67"
           },
           {
             "$ref": "#/68"
+          },
+          {
+            "$ref": "#/69"
           }
         ]
       },
@@ -1020,14 +1036,14 @@
         "properties": {
           "principal": {
             "type": {
-              "$ref": "#/65"
+              "$ref": "#/66"
             },
             "flags": 1,
             "description": "The principal"
           },
           "role": {
             "type": {
-              "$ref": "#/69"
+              "$ref": "#/70"
             },
             "flags": 1,
             "description": "The connection role of the principal"
@@ -1052,7 +1068,680 @@
         "$type": "ResourceType",
         "name": "ConnectionRoleAssignment",
         "body": {
-          "$ref": "#/70"
+          "$ref": "#/71"
+        },
+        "readableScopes": 31,
+        "writableScopes": 31
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/0"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "FabricItemDefinitionPart",
+        "properties": {
+          "path": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The definition part path"
+          },
+          "payload": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Base64-encoded definition part. Specify exactly one of payload or content."
+          },
+          "content": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "UTF-8 text to encode as the definition part payload."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/74"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "FabricItemDefinition",
+        "properties": {
+          "format": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The definition format"
+          },
+          "parts": {
+            "type": {
+              "$ref": "#/75"
+            },
+            "flags": 1,
+            "description": "The item definition parts"
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "DataBuildToolJob",
+        "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
+          "displayName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The item display name"
+          },
+          "description": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The item description"
+          },
+          "folderId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The folder that contains the item"
+          },
+          "tags": {
+            "type": {
+              "$ref": "#/73"
+            },
+            "flags": 0,
+            "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
+          },
+          "definition": {
+            "type": {
+              "$ref": "#/76"
+            },
+            "flags": 0,
+            "description": "The item definition"
+          },
+          "type": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The Fabric item type"
+          },
+          "workspaceId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 17,
+            "description": "The containing Fabric workspace ID"
+          },
+          "id": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 18,
+            "description": "The Fabric item ID"
+          }
+        }
+      },
+      {
+        "$type": "ResourceType",
+        "name": "DataBuildToolJob",
+        "body": {
+          "$ref": "#/77"
+        },
+        "readableScopes": 31,
+        "writableScopes": 31
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "Wait"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "InvokeCopyJob"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "TridentNotebook"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "Fail"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/79"
+          },
+          {
+            "$ref": "#/80"
+          },
+          {
+            "$ref": "#/81"
+          },
+          {
+            "$ref": "#/82"
+          }
+        ]
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "Succeeded"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "Failed"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "Skipped"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "Completed"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/84"
+          },
+          {
+            "$ref": "#/85"
+          },
+          {
+            "$ref": "#/86"
+          },
+          {
+            "$ref": "#/87"
+          }
+        ]
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/4"
+          },
+          {
+            "$ref": "#/88"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "PipelineDependency",
+        "properties": {
+          "activity": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "Name of the predecessor activity"
+          },
+          "condition": {
+            "type": {
+              "$ref": "#/89"
+            },
+            "flags": 0,
+            "description": "When to run after the predecessor. Defaults to Succeeded."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/90"
+        }
+      },
+      {
+        "$type": "IntegerType"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/4"
+          },
+          {
+            "$ref": "#/92"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "PipelineActivity",
+        "properties": {
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "Unique activity name"
+          },
+          "type": {
+            "type": {
+              "$ref": "#/83"
+            },
+            "flags": 1,
+            "description": "The activity to run"
+          },
+          "dependencies": {
+            "type": {
+              "$ref": "#/91"
+            },
+            "flags": 0,
+            "description": "Conditions on activities declared earlier in this list"
+          },
+          "workspaceId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Workspace containing the copy job or notebook. Defaults to the pipeline workspace."
+          },
+          "copyJobId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Copy job ID for InvokeCopyJob"
+          },
+          "notebookId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Notebook ID for TridentNotebook"
+          },
+          "waitTimeInSeconds": {
+            "type": {
+              "$ref": "#/93"
+            },
+            "flags": 0,
+            "description": "Positive duration for Wait"
+          },
+          "message": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Error message for Fail"
+          },
+          "errorCode": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Error code for Fail"
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/94"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "DataPipeline",
+        "properties": {
+          "activities": {
+            "type": {
+              "$ref": "#/95"
+            },
+            "flags": 0,
+            "description": "Pipeline activities. Use definition instead for other activity types or advanced settings."
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
+          "displayName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The item display name"
+          },
+          "description": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The item description"
+          },
+          "folderId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The folder that contains the item"
+          },
+          "tags": {
+            "type": {
+              "$ref": "#/73"
+            },
+            "flags": 0,
+            "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
+          },
+          "definition": {
+            "type": {
+              "$ref": "#/76"
+            },
+            "flags": 0,
+            "description": "The item definition"
+          },
+          "type": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The Fabric item type"
+          },
+          "workspaceId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 17,
+            "description": "The containing Fabric workspace ID"
+          },
+          "id": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 18,
+            "description": "The Fabric item ID"
+          }
+        }
+      },
+      {
+        "$type": "ResourceType",
+        "name": "DataPipeline",
+        "body": {
+          "$ref": "#/96"
+        },
+        "readableScopes": 31,
+        "writableScopes": 31
+      },
+      {
+        "$type": "ObjectType",
+        "name": "CopyJobLakehouse",
+        "properties": {
+          "lakehouseId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "Lakehouse ID"
+          },
+          "workspaceId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Workspace containing the lakehouse. Defaults to the copy job workspace."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "CopyJobAzureSql",
+        "properties": {
+          "connectionId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "Existing Fabric connection ID"
+          },
+          "database": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "Source database name"
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "CopyJobEndpoint",
+        "properties": {
+          "lakehouse": {
+            "type": {
+              "$ref": "#/98"
+            },
+            "flags": 0,
+            "description": "Source lakehouse. Specify either lakehouse or azureSql."
+          },
+          "azureSql": {
+            "type": {
+              "$ref": "#/99"
+            },
+            "flags": 0,
+            "description": "Source Azure SQL database. Specify either lakehouse or azureSql."
+          }
+        }
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "Append"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "Overwrite"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/101"
+          },
+          {
+            "$ref": "#/102"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "CopyJobTable",
+        "properties": {
+          "sourceTable": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "Source table name"
+          },
+          "sourceSchema": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Source schema"
+          },
+          "destinationTable": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Destination table name. Defaults to sourceTable."
+          },
+          "destinationSchema": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Destination schema"
+          },
+          "writeBehavior": {
+            "type": {
+              "$ref": "#/103"
+            },
+            "flags": 1,
+            "description": "How to write the destination table"
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/104"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "CopyJobConfiguration",
+        "properties": {
+          "source": {
+            "type": {
+              "$ref": "#/100"
+            },
+            "flags": 1,
+            "description": "Source database or lakehouse"
+          },
+          "destination": {
+            "type": {
+              "$ref": "#/98"
+            },
+            "flags": 1,
+            "description": "Destination lakehouse"
+          },
+          "tables": {
+            "type": {
+              "$ref": "#/105"
+            },
+            "flags": 1,
+            "description": "Tables to copy"
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "CopyJob",
+        "properties": {
+          "configuration": {
+            "type": {
+              "$ref": "#/106"
+            },
+            "flags": 0,
+            "description": "Batch table copy settings. Use definition instead for CDC or other connectors."
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
+          "displayName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The item display name"
+          },
+          "description": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The item description"
+          },
+          "folderId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The folder that contains the item"
+          },
+          "tags": {
+            "type": {
+              "$ref": "#/73"
+            },
+            "flags": 0,
+            "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
+          },
+          "definition": {
+            "type": {
+              "$ref": "#/76"
+            },
+            "flags": 0,
+            "description": "The item definition"
+          },
+          "type": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The Fabric item type"
+          },
+          "workspaceId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 17,
+            "description": "The containing Fabric workspace ID"
+          },
+          "id": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 18,
+            "description": "The Fabric item ID"
+          }
+        }
+      },
+      {
+        "$type": "ResourceType",
+        "name": "CopyJob",
+        "body": {
+          "$ref": "#/107"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -1101,7 +1790,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/72"
+          "$ref": "#/109"
         }
       },
       {
@@ -1124,10 +1813,10 @@
           },
           "stages": {
             "type": {
-              "$ref": "#/73"
+              "$ref": "#/110"
             },
             "flags": 1,
-            "description": "The deployment pipeline stages, ordered from earliest to latest. Must contain between 2 and 10 stages."
+            "description": "The deployment pipeline stages, ordered from earliest to latest. Must contain between 2 and 10 stages. The stage count cannot change after creation."
           },
           "id": {
             "type": {
@@ -1142,7 +1831,7 @@
         "$type": "ResourceType",
         "name": "DeploymentPipeline",
         "body": {
-          "$ref": "#/74"
+          "$ref": "#/111"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -1167,16 +1856,16 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/76"
+            "$ref": "#/113"
           },
           {
-            "$ref": "#/77"
+            "$ref": "#/114"
           },
           {
-            "$ref": "#/78"
+            "$ref": "#/115"
           },
           {
-            "$ref": "#/79"
+            "$ref": "#/116"
           }
         ]
       },
@@ -1193,7 +1882,7 @@
           },
           "type": {
             "type": {
-              "$ref": "#/80"
+              "$ref": "#/117"
             },
             "flags": 1,
             "description": "The type of the principal"
@@ -1208,7 +1897,7 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/82"
+            "$ref": "#/119"
           }
         ]
       },
@@ -1218,14 +1907,14 @@
         "properties": {
           "principal": {
             "type": {
-              "$ref": "#/81"
+              "$ref": "#/118"
             },
             "flags": 1,
             "description": "The principal"
           },
           "role": {
             "type": {
-              "$ref": "#/83"
+              "$ref": "#/120"
             },
             "flags": 1,
             "description": "The deployment pipeline role of the principal"
@@ -1250,7 +1939,7 @@
         "$type": "ResourceType",
         "name": "DeploymentPipelineRoleAssignment",
         "body": {
-          "$ref": "#/84"
+          "$ref": "#/121"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -1281,62 +1970,10 @@
         "properties": {
           "digitalTwinBuilderItemReference": {
             "type": {
-              "$ref": "#/86"
+              "$ref": "#/123"
             },
             "flags": 1,
             "description": "The Digital Twin Builder item that this flow belongs to"
-          }
-        }
-      },
-      {
-        "$type": "ArrayType",
-        "itemType": {
-          "$ref": "#/0"
-        }
-      },
-      {
-        "$type": "ObjectType",
-        "name": "FabricItemDefinitionPart",
-        "properties": {
-          "path": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 1,
-            "description": "The definition part path"
-          },
-          "payload": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 1,
-            "description": "The base64-encoded definition part payload"
-          }
-        }
-      },
-      {
-        "$type": "ArrayType",
-        "itemType": {
-          "$ref": "#/89"
-        }
-      },
-      {
-        "$type": "ObjectType",
-        "name": "FabricItemDefinition",
-        "properties": {
-          "format": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 0,
-            "description": "The definition format"
-          },
-          "parts": {
-            "type": {
-              "$ref": "#/90"
-            },
-            "flags": 1,
-            "description": "The item definition parts"
           }
         }
       },
@@ -1346,10 +1983,24 @@
         "properties": {
           "configuration": {
             "type": {
-              "$ref": "#/87"
+              "$ref": "#/124"
             },
             "flags": 0,
             "description": "The Digital Twin Builder Flow creation configuration. Changing this forces recreation of the flow. Required unless the flow is created from a definition."
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
           },
           "displayName": {
             "type": {
@@ -1374,14 +2025,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -1413,7 +2064,7 @@
         "$type": "ResourceType",
         "name": "DigitalTwinBuilderFlow",
         "body": {
-          "$ref": "#/92"
+          "$ref": "#/125"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -1456,7 +2107,7 @@
         "$type": "ResourceType",
         "name": "Domain",
         "body": {
-          "$ref": "#/94"
+          "$ref": "#/127"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -1485,19 +2136,19 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/96"
+            "$ref": "#/129"
           },
           {
-            "$ref": "#/97"
+            "$ref": "#/130"
           },
           {
-            "$ref": "#/98"
+            "$ref": "#/131"
           },
           {
-            "$ref": "#/99"
+            "$ref": "#/132"
           },
           {
-            "$ref": "#/100"
+            "$ref": "#/133"
           }
         ]
       },
@@ -1514,7 +2165,7 @@
           },
           "type": {
             "type": {
-              "$ref": "#/101"
+              "$ref": "#/134"
             },
             "flags": 1,
             "description": "The type of the principal"
@@ -1524,7 +2175,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/102"
+          "$ref": "#/135"
         }
       },
       {
@@ -1539,10 +2190,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/104"
+            "$ref": "#/137"
           },
           {
-            "$ref": "#/105"
+            "$ref": "#/138"
           }
         ]
       },
@@ -1552,7 +2203,7 @@
         "properties": {
           "principals": {
             "type": {
-              "$ref": "#/103"
+              "$ref": "#/136"
             },
             "flags": 1,
             "description": "The set of principals that hold the role on the domain"
@@ -1566,7 +2217,7 @@
           },
           "role": {
             "type": {
-              "$ref": "#/106"
+              "$ref": "#/139"
             },
             "flags": 17,
             "description": "The role assigned to the principals"
@@ -1577,7 +2228,7 @@
         "$type": "ResourceType",
         "name": "DomainRoleAssignments",
         "body": {
-          "$ref": "#/107"
+          "$ref": "#/140"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -1588,7 +2239,7 @@
         "properties": {
           "workspaceIds": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 1,
             "description": "The set of Workspace IDs assigned to the domain"
@@ -1606,7 +2257,7 @@
         "$type": "ResourceType",
         "name": "DomainWorkspaceAssignment",
         "body": {
-          "$ref": "#/109"
+          "$ref": "#/142"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -1639,22 +2290,22 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/111"
+            "$ref": "#/144"
           },
           {
-            "$ref": "#/112"
+            "$ref": "#/145"
           },
           {
-            "$ref": "#/113"
+            "$ref": "#/146"
           },
           {
-            "$ref": "#/114"
+            "$ref": "#/147"
           },
           {
-            "$ref": "#/115"
+            "$ref": "#/148"
           },
           {
-            "$ref": "#/116"
+            "$ref": "#/149"
           }
         ]
       },
@@ -1665,7 +2316,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/117"
+            "$ref": "#/150"
           }
         ]
       },
@@ -1675,7 +2326,7 @@
         "properties": {
           "state": {
             "type": {
-              "$ref": "#/118"
+              "$ref": "#/151"
             },
             "flags": 2,
             "description": "The publish state"
@@ -1688,14 +2339,14 @@
         "properties": {
           "sparkLibraries": {
             "type": {
-              "$ref": "#/119"
+              "$ref": "#/152"
             },
             "flags": 2,
             "description": "Spark libraries publish information"
           },
           "sparkSettings": {
             "type": {
-              "$ref": "#/119"
+              "$ref": "#/152"
             },
             "flags": 2,
             "description": "Spark settings publish information"
@@ -1708,7 +2359,7 @@
         "properties": {
           "state": {
             "type": {
-              "$ref": "#/118"
+              "$ref": "#/151"
             },
             "flags": 2,
             "description": "The publish state"
@@ -1736,7 +2387,7 @@
           },
           "componentPublishInfo": {
             "type": {
-              "$ref": "#/120"
+              "$ref": "#/153"
             },
             "flags": 2,
             "description": "Component publish information"
@@ -1749,10 +2400,24 @@
         "properties": {
           "publishDetails": {
             "type": {
-              "$ref": "#/121"
+              "$ref": "#/154"
             },
             "flags": 2,
             "description": "Details of the environment publish operation"
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
           },
           "displayName": {
             "type": {
@@ -1777,14 +2442,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -1816,7 +2481,7 @@
         "$type": "ResourceType",
         "name": "Environment",
         "body": {
-          "$ref": "#/122"
+          "$ref": "#/155"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -1840,7 +2505,7 @@
         "properties": {
           "configuration": {
             "type": {
-              "$ref": "#/124"
+              "$ref": "#/157"
             },
             "flags": 0,
             "description": "The Eventhouse creation configuration. Changing this forces recreation of the Eventhouse. Cannot be used together with definition."
@@ -1861,7 +2526,7 @@
           },
           "databaseIds": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 2,
             "description": "The IDs of all KQL Database children of this Eventhouse"
@@ -1872,6 +2537,20 @@
             },
             "flags": 2,
             "description": "The minimum consumption units for the Eventhouse"
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
           },
           "displayName": {
             "type": {
@@ -1896,14 +2575,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -1935,7 +2614,7 @@
         "$type": "ResourceType",
         "name": "Eventhouse",
         "body": {
-          "$ref": "#/125"
+          "$ref": "#/158"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -1952,10 +2631,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/127"
+            "$ref": "#/160"
           },
           {
-            "$ref": "#/128"
+            "$ref": "#/161"
           }
         ]
       },
@@ -1966,7 +2645,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/129"
+            "$ref": "#/162"
           }
         ]
       },
@@ -1976,7 +2655,7 @@
         "properties": {
           "type": {
             "type": {
-              "$ref": "#/130"
+              "$ref": "#/163"
             },
             "flags": 0,
             "description": "The type of the recipient. Defaults to User"
@@ -1987,6 +2666,13 @@
             },
             "flags": 0,
             "description": "The user principal name of the recipient. Required when type is User"
+          },
+          "principalId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The Microsoft Entra object ID of the recipient service principal. Required when type is ServicePrincipal"
           },
           "tenantId": {
             "type": {
@@ -2037,16 +2723,16 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/133"
+            "$ref": "#/166"
           },
           {
-            "$ref": "#/134"
+            "$ref": "#/167"
           },
           {
-            "$ref": "#/135"
+            "$ref": "#/168"
           },
           {
-            "$ref": "#/136"
+            "$ref": "#/169"
           }
         ]
       },
@@ -2057,7 +2743,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/137"
+            "$ref": "#/170"
           }
         ]
       },
@@ -2067,14 +2753,14 @@
         "properties": {
           "paths": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 1,
             "description": "The paths to share. Each path must start with 'Files/' or 'Tables/' followed by a subpath - the root folder itself cannot be shared"
           },
           "recipient": {
             "type": {
-              "$ref": "#/131"
+              "$ref": "#/164"
             },
             "flags": 1,
             "description": "The recipient of the external data share"
@@ -2102,14 +2788,14 @@
           },
           "principalModel": {
             "type": {
-              "$ref": "#/132"
+              "$ref": "#/165"
             },
             "flags": 2,
             "description": "The creator principal of the external data share"
           },
           "status": {
             "type": {
-              "$ref": "#/138"
+              "$ref": "#/171"
             },
             "flags": 2,
             "description": "The status of the external data share"
@@ -2141,7 +2827,7 @@
         "$type": "ResourceType",
         "name": "ExternalDataShare",
         "body": {
-          "$ref": "#/139"
+          "$ref": "#/172"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -2184,7 +2870,7 @@
         "$type": "ResourceType",
         "name": "Folder",
         "body": {
-          "$ref": "#/141"
+          "$ref": "#/174"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -2205,13 +2891,13 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/143"
+            "$ref": "#/176"
           },
           {
-            "$ref": "#/144"
+            "$ref": "#/177"
           },
           {
-            "$ref": "#/145"
+            "$ref": "#/178"
           }
         ]
       },
@@ -2250,20 +2936,6 @@
         }
       },
       {
-        "$type": "IntegerType"
-      },
-      {
-        "$type": "UnionType",
-        "elements": [
-          {
-            "$ref": "#/4"
-          },
-          {
-            "$ref": "#/148"
-          }
-        ]
-      },
-      {
         "$type": "StringLiteralType",
         "value": "Failover"
       },
@@ -2275,10 +2947,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/150"
+            "$ref": "#/181"
           },
           {
-            "$ref": "#/151"
+            "$ref": "#/182"
           }
         ]
       },
@@ -2289,7 +2961,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/152"
+            "$ref": "#/183"
           }
         ]
       },
@@ -2319,7 +2991,7 @@
         "properties": {
           "type": {
             "type": {
-              "$ref": "#/146"
+              "$ref": "#/179"
             },
             "flags": 1,
             "description": "The Gateway type. Only 'VirtualNetwork' gateways can be created; the on-premises types can only be referenced."
@@ -2340,35 +3012,35 @@
           },
           "virtualNetworkAzureResource": {
             "type": {
-              "$ref": "#/147"
+              "$ref": "#/180"
             },
             "flags": 0,
             "description": "The Azure virtual network resource. Required when 'type' is 'VirtualNetwork'."
           },
           "inactivityMinutesBeforeSleep": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The inactivity minutes before sleep. Must be one of: 30, 60, 90, 120, 150, 240, 360, 480, 720, 1440. Required when 'type' is 'VirtualNetwork'."
           },
           "numberOfMemberGateways": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The number of member gateways. Mutually exclusive with minMemberGatewayCount/maxMemberGatewayCount"
           },
           "minMemberGatewayCount": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The minimum number of member gateways to scale down to. Must be set together with maxMemberGatewayCount"
           },
           "maxMemberGatewayCount": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The maximum number of member gateways to scale up to. Must be set together with minMemberGatewayCount"
@@ -2389,14 +3061,14 @@
           },
           "loadBalancingSetting": {
             "type": {
-              "$ref": "#/153"
+              "$ref": "#/184"
             },
             "flags": 2,
             "description": "The load balancing setting of the on-premises Gateway"
           },
           "publicKey": {
             "type": {
-              "$ref": "#/154"
+              "$ref": "#/185"
             },
             "flags": 2,
             "description": "The public key of the primary gateway member, used to encrypt connection credentials"
@@ -2421,7 +3093,7 @@
         "$type": "ResourceType",
         "name": "Gateway",
         "body": {
-          "$ref": "#/155"
+          "$ref": "#/186"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -2442,13 +3114,13 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/157"
+            "$ref": "#/188"
           },
           {
-            "$ref": "#/158"
+            "$ref": "#/189"
           },
           {
-            "$ref": "#/159"
+            "$ref": "#/190"
           }
         ]
       },
@@ -2458,14 +3130,14 @@
         "properties": {
           "principal": {
             "type": {
-              "$ref": "#/81"
+              "$ref": "#/118"
             },
             "flags": 1,
             "description": "The principal"
           },
           "role": {
             "type": {
-              "$ref": "#/160"
+              "$ref": "#/191"
             },
             "flags": 1,
             "description": "The gateway role of the principal"
@@ -2490,7 +3162,189 @@
         "$type": "ResourceType",
         "name": "GatewayRoleAssignment",
         "body": {
-          "$ref": "#/161"
+          "$ref": "#/192"
+        },
+        "readableScopes": 31,
+        "writableScopes": 31
+      },
+      {
+        "$type": "ObjectType",
+        "name": "ItemConnectionInfo",
+        "properties": {
+          "id": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The connection ID, if available"
+          },
+          "displayName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The connection display name"
+          },
+          "gatewayId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The gateway ID, if applicable"
+          },
+          "connectivityType": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The connectivity type"
+          },
+          "type": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The data source type"
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/194"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "ItemConnections",
+        "properties": {
+          "connections": {
+            "type": {
+              "$ref": "#/195"
+            },
+            "flags": 2,
+            "description": "The connections used by the item"
+          },
+          "workspaceId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 17,
+            "description": "The workspace ID"
+          },
+          "itemId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 17,
+            "description": "The item ID"
+          }
+        }
+      },
+      {
+        "$type": "ResourceType",
+        "name": "ItemConnections",
+        "body": {
+          "$ref": "#/196"
+        },
+        "readableScopes": 31,
+        "writableScopes": 31
+      },
+      {
+        "$type": "ObjectType",
+        "name": "ItemJob",
+        "properties": {
+          "jobType": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The Fabric job type, such as Execute. Required for execution."
+          },
+          "execute": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Submit a new job on every deployment. Defaults to false. The extension does not persist previous runs."
+          },
+          "waitForCompletion": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Wait for completion and fail on failure, cancellation, deduplication or timeout. Defaults to false."
+          },
+          "timeoutSeconds": {
+            "type": {
+              "$ref": "#/93"
+            },
+            "flags": 0,
+            "description": "Maximum wait in seconds (1–3600, default 300). Timing out does not cancel the Fabric job."
+          },
+          "status": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The last observed Fabric job status"
+          },
+          "startTimeUtc": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The run's start time in UTC"
+          },
+          "endTimeUtc": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The run's end time in UTC"
+          },
+          "rootActivityId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The Fabric root activity ID"
+          },
+          "failureCode": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The Fabric job failure code"
+          },
+          "workspaceId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 17,
+            "description": "The workspace ID"
+          },
+          "itemId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 17,
+            "description": "The item ID"
+          },
+          "jobInstanceId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 16,
+            "description": "The Fabric job instance ID. Supply this to monitor a previous run without submitting another."
+          }
+        }
+      },
+      {
+        "$type": "ResourceType",
+        "name": "ItemJob",
+        "body": {
+          "$ref": "#/198"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -2515,16 +3369,16 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/163"
+            "$ref": "#/200"
           },
           {
-            "$ref": "#/164"
+            "$ref": "#/201"
           },
           {
-            "$ref": "#/165"
+            "$ref": "#/202"
           },
           {
-            "$ref": "#/166"
+            "$ref": "#/203"
           }
         ]
       },
@@ -2560,32 +3414,32 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/168"
+            "$ref": "#/205"
           },
           {
-            "$ref": "#/169"
+            "$ref": "#/206"
           },
           {
-            "$ref": "#/170"
+            "$ref": "#/207"
           },
           {
-            "$ref": "#/171"
+            "$ref": "#/208"
           },
           {
-            "$ref": "#/172"
+            "$ref": "#/209"
           },
           {
-            "$ref": "#/173"
+            "$ref": "#/210"
           },
           {
-            "$ref": "#/174"
+            "$ref": "#/211"
           }
         ]
       },
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/175"
+          "$ref": "#/212"
         }
       },
       {
@@ -2600,10 +3454,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/177"
+            "$ref": "#/214"
           },
           {
-            "$ref": "#/178"
+            "$ref": "#/215"
           }
         ]
       },
@@ -2631,19 +3485,19 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/180"
+            "$ref": "#/217"
           },
           {
-            "$ref": "#/181"
+            "$ref": "#/218"
           },
           {
-            "$ref": "#/182"
+            "$ref": "#/219"
           },
           {
-            "$ref": "#/183"
+            "$ref": "#/220"
           },
           {
-            "$ref": "#/184"
+            "$ref": "#/221"
           }
         ]
       },
@@ -2654,7 +3508,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/185"
+            "$ref": "#/222"
           }
         ]
       },
@@ -2665,7 +3519,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/175"
+            "$ref": "#/212"
           }
         ]
       },
@@ -2675,28 +3529,28 @@
         "properties": {
           "occurrenceType": {
             "type": {
-              "$ref": "#/179"
+              "$ref": "#/216"
             },
             "flags": 1,
             "description": "The day for triggering jobs"
           },
           "dayOfMonth": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The date to trigger the job (1-31). Required when occurrenceType is DayOfMonth"
           },
           "weekIndex": {
             "type": {
-              "$ref": "#/186"
+              "$ref": "#/223"
             },
             "flags": 0,
             "description": "The week of the month. Required when occurrenceType is OrdinalWeekday"
           },
           "weekday": {
             "type": {
-              "$ref": "#/187"
+              "$ref": "#/224"
             },
             "flags": 0,
             "description": "The weekday for triggering jobs. Required when occurrenceType is OrdinalWeekday"
@@ -2709,10 +3563,17 @@
         "properties": {
           "type": {
             "type": {
-              "$ref": "#/167"
+              "$ref": "#/204"
             },
             "flags": 1,
             "description": "The type of the schedule plan"
+          },
+          "localTimeZoneId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Windows time zone ID for the schedule's local time slots. Defaults to UTC. Start and end timestamps remain in UTC."
           },
           "startDateTime": {
             "type": {
@@ -2730,35 +3591,35 @@
           },
           "interval": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The time interval in minutes (1-5270400). Required when type is Cron"
           },
           "times": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "A list of time slots in hh:mm format, at most 100 elements. Required when type is Daily, Weekly, or Monthly"
           },
           "weekdays": {
             "type": {
-              "$ref": "#/176"
+              "$ref": "#/213"
             },
             "flags": 0,
             "description": "A list of weekdays, at most 7 elements. Required when type is Weekly"
           },
           "recurrence": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The monthly job repeat interval (1-12). Required when type is Monthly"
           },
           "occurrence": {
             "type": {
-              "$ref": "#/188"
+              "$ref": "#/225"
             },
             "flags": 0,
             "description": "A date for triggering the job. Required when type is Monthly"
@@ -2789,6 +3650,20 @@
         "$type": "ObjectType",
         "name": "ItemJobScheduler",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 4,
+            "description": "ID of the schedule to update. Without an ID or manageSingleSchedule each deployment creates a new schedule."
+          },
+          "manageSingleSchedule": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 4,
+            "description": "Manage the only schedule for this item and job type. Fail if multiple schedules exist."
+          },
           "enabled": {
             "type": {
               "$ref": "#/11"
@@ -2798,7 +3673,7 @@
           },
           "configuration": {
             "type": {
-              "$ref": "#/189"
+              "$ref": "#/226"
             },
             "flags": 1,
             "description": "The schedule configuration"
@@ -2812,7 +3687,7 @@
           },
           "owner": {
             "type": {
-              "$ref": "#/190"
+              "$ref": "#/227"
             },
             "flags": 2,
             "description": "The user identity that created this schedule or last modified it"
@@ -2851,7 +3726,7 @@
         "$type": "ResourceType",
         "name": "ItemJobScheduler",
         "body": {
-          "$ref": "#/191"
+          "$ref": "#/228"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -2868,10 +3743,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/193"
+            "$ref": "#/230"
           },
           {
-            "$ref": "#/194"
+            "$ref": "#/231"
           }
         ]
       },
@@ -2882,7 +3757,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/195"
+            "$ref": "#/232"
           }
         ]
       },
@@ -2899,7 +3774,7 @@
           },
           "databaseType": {
             "type": {
-              "$ref": "#/196"
+              "$ref": "#/233"
             },
             "flags": 0,
             "description": "The type of KQL Database to create. Defaults to ReadWrite."
@@ -2933,14 +3808,14 @@
         "properties": {
           "configuration": {
             "type": {
-              "$ref": "#/197"
+              "$ref": "#/234"
             },
             "flags": 0,
             "description": "The KQL Database creation configuration. Changing this forces recreation of the KQL Database. Required unless the KQL Database is created from a definition."
           },
           "databaseType": {
             "type": {
-              "$ref": "#/196"
+              "$ref": "#/233"
             },
             "flags": 2,
             "description": "The type of the KQL Database"
@@ -2958,6 +3833,20 @@
             },
             "flags": 2,
             "description": "The ingestion service URI"
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
           },
           "displayName": {
             "type": {
@@ -2982,14 +3871,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -3021,7 +3910,7 @@
         "$type": "ResourceType",
         "name": "KQLDatabase",
         "body": {
-          "$ref": "#/198"
+          "$ref": "#/235"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -3073,10 +3962,24 @@
           },
           "sqlEndpointProperties": {
             "type": {
-              "$ref": "#/200"
+              "$ref": "#/237"
             },
             "flags": 2,
             "description": "Properties of the mirrored database SQL endpoint"
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
           },
           "displayName": {
             "type": {
@@ -3101,14 +4004,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -3140,7 +4043,7 @@
         "$type": "ResourceType",
         "name": "MirroredDatabase",
         "body": {
-          "$ref": "#/201"
+          "$ref": "#/238"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -3165,7 +4068,7 @@
           },
           "scope": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 2,
             "description": "The scope of the mirrored catalog"
@@ -3179,10 +4082,24 @@
           },
           "sqlEndpointProperties": {
             "type": {
-              "$ref": "#/200"
+              "$ref": "#/237"
             },
             "flags": 2,
             "description": "Properties of the mirrored catalog SQL endpoint"
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
           },
           "displayName": {
             "type": {
@@ -3207,14 +4124,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -3246,7 +4163,7 @@
         "$type": "ResourceType",
         "name": "MirroredCatalog",
         "body": {
-          "$ref": "#/203"
+          "$ref": "#/240"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -3262,6 +4179,20 @@
             "flags": 2,
             "description": "The state of the Operations Agent"
           },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -3285,14 +4216,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -3324,7 +4255,7 @@
         "$type": "ResourceType",
         "name": "OperationsAgent",
         "body": {
-          "$ref": "#/205"
+          "$ref": "#/242"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -3339,6 +4270,20 @@
             },
             "flags": 0,
             "description": "The name of the active value set of the Variable Library"
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
           },
           "displayName": {
             "type": {
@@ -3363,14 +4308,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -3402,7 +4347,7 @@
         "$type": "ResourceType",
         "name": "VariableLibrary",
         "body": {
-          "$ref": "#/207"
+          "$ref": "#/244"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -3415,7 +4360,7 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/209"
+            "$ref": "#/246"
           }
         ]
       },
@@ -3425,7 +4370,7 @@
         "properties": {
           "type": {
             "type": {
-              "$ref": "#/210"
+              "$ref": "#/247"
             },
             "flags": 1,
             "description": "The identity type"
@@ -3470,6 +4415,13 @@
         "$type": "ObjectType",
         "name": "Workspace",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target an existing workspace by ID instead of matching its name."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -3500,7 +4452,7 @@
           },
           "identity": {
             "type": {
-              "$ref": "#/211"
+              "$ref": "#/248"
             },
             "flags": 0,
             "description": "The workspace identity. Set this to provision a system-assigned identity for the workspace."
@@ -3535,7 +4487,7 @@
           },
           "oneLakeEndpoints": {
             "type": {
-              "$ref": "#/212"
+              "$ref": "#/249"
             },
             "flags": 2,
             "description": "The OneLake API endpoints associated with the workspace"
@@ -3553,7 +4505,7 @@
         "$type": "ResourceType",
         "name": "Workspace",
         "body": {
-          "$ref": "#/213"
+          "$ref": "#/250"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -3562,6 +4514,20 @@
         "$type": "ObjectType",
         "name": "AnomalyDetector",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -3585,14 +4551,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -3624,7 +4590,7 @@
         "$type": "ResourceType",
         "name": "AnomalyDetector",
         "body": {
-          "$ref": "#/215"
+          "$ref": "#/252"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -3633,6 +4599,20 @@
         "$type": "ObjectType",
         "name": "ApacheAirflowJob",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -3656,14 +4636,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -3695,78 +4675,7 @@
         "$type": "ResourceType",
         "name": "ApacheAirflowJob",
         "body": {
-          "$ref": "#/217"
-        },
-        "readableScopes": 31,
-        "writableScopes": 31
-      },
-      {
-        "$type": "ObjectType",
-        "name": "CopyJob",
-        "properties": {
-          "displayName": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 1,
-            "description": "The item display name"
-          },
-          "description": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 0,
-            "description": "The item description"
-          },
-          "folderId": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 0,
-            "description": "The folder that contains the item"
-          },
-          "tags": {
-            "type": {
-              "$ref": "#/88"
-            },
-            "flags": 0,
-            "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
-          },
-          "definition": {
-            "type": {
-              "$ref": "#/91"
-            },
-            "flags": 0,
-            "description": "The item definition"
-          },
-          "type": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 2,
-            "description": "The Fabric item type"
-          },
-          "workspaceId": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 17,
-            "description": "The containing Fabric workspace ID"
-          },
-          "id": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 18,
-            "description": "The Fabric item ID"
-          }
-        }
-      },
-      {
-        "$type": "ResourceType",
-        "name": "CopyJob",
-        "body": {
-          "$ref": "#/219"
+          "$ref": "#/254"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -3775,6 +4684,20 @@
         "$type": "ObjectType",
         "name": "CosmosDBDatabase",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -3798,14 +4721,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -3837,7 +4760,7 @@
         "$type": "ResourceType",
         "name": "CosmosDBDatabase",
         "body": {
-          "$ref": "#/221"
+          "$ref": "#/256"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -3846,6 +4769,20 @@
         "$type": "ObjectType",
         "name": "DataAgent",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -3869,14 +4806,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -3908,7 +4845,7 @@
         "$type": "ResourceType",
         "name": "DataAgent",
         "body": {
-          "$ref": "#/223"
+          "$ref": "#/258"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -3917,6 +4854,20 @@
         "$type": "ObjectType",
         "name": "Dataflow",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -3940,14 +4891,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -3979,78 +4930,7 @@
         "$type": "ResourceType",
         "name": "Dataflow",
         "body": {
-          "$ref": "#/225"
-        },
-        "readableScopes": 31,
-        "writableScopes": 31
-      },
-      {
-        "$type": "ObjectType",
-        "name": "DataPipeline",
-        "properties": {
-          "displayName": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 1,
-            "description": "The item display name"
-          },
-          "description": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 0,
-            "description": "The item description"
-          },
-          "folderId": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 0,
-            "description": "The folder that contains the item"
-          },
-          "tags": {
-            "type": {
-              "$ref": "#/88"
-            },
-            "flags": 0,
-            "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
-          },
-          "definition": {
-            "type": {
-              "$ref": "#/91"
-            },
-            "flags": 0,
-            "description": "The item definition"
-          },
-          "type": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 2,
-            "description": "The Fabric item type"
-          },
-          "workspaceId": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 17,
-            "description": "The containing Fabric workspace ID"
-          },
-          "id": {
-            "type": {
-              "$ref": "#/0"
-            },
-            "flags": 18,
-            "description": "The Fabric item ID"
-          }
-        }
-      },
-      {
-        "$type": "ResourceType",
-        "name": "DataPipeline",
-        "body": {
-          "$ref": "#/227"
+          "$ref": "#/260"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -4059,6 +4939,20 @@
         "$type": "ObjectType",
         "name": "DigitalTwinBuilder",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -4082,14 +4976,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -4121,7 +5015,7 @@
         "$type": "ResourceType",
         "name": "DigitalTwinBuilder",
         "body": {
-          "$ref": "#/229"
+          "$ref": "#/262"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -4130,6 +5024,20 @@
         "$type": "ObjectType",
         "name": "Eventstream",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -4153,14 +5061,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -4192,7 +5100,7 @@
         "$type": "ResourceType",
         "name": "Eventstream",
         "body": {
-          "$ref": "#/231"
+          "$ref": "#/264"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -4201,6 +5109,20 @@
         "$type": "ObjectType",
         "name": "GraphQLApi",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -4224,14 +5146,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -4263,7 +5185,7 @@
         "$type": "ResourceType",
         "name": "GraphQLApi",
         "body": {
-          "$ref": "#/233"
+          "$ref": "#/266"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -4272,6 +5194,20 @@
         "$type": "ObjectType",
         "name": "KQLDashboard",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -4295,14 +5231,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -4334,7 +5270,7 @@
         "$type": "ResourceType",
         "name": "KQLDashboard",
         "body": {
-          "$ref": "#/235"
+          "$ref": "#/268"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -4343,6 +5279,20 @@
         "$type": "ObjectType",
         "name": "KQLQueryset",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -4366,14 +5316,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -4405,7 +5355,7 @@
         "$type": "ResourceType",
         "name": "KQLQueryset",
         "body": {
-          "$ref": "#/237"
+          "$ref": "#/270"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -4456,10 +5406,10 @@
         "properties": {
           "configuration": {
             "type": {
-              "$ref": "#/239"
+              "$ref": "#/272"
             },
-            "flags": 1,
-            "description": "Lakehouse creation configuration"
+            "flags": 0,
+            "description": "Lakehouse creation configuration. Cannot be combined with definition."
           },
           "oneLakeFilesPath": {
             "type": {
@@ -4484,10 +5434,24 @@
           },
           "sqlEndpointProperties": {
             "type": {
-              "$ref": "#/240"
+              "$ref": "#/273"
             },
             "flags": 2,
             "description": "Properties of the Lakehouse SQL endpoint"
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
           },
           "displayName": {
             "type": {
@@ -4512,14 +5476,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -4551,7 +5515,7 @@
         "$type": "ResourceType",
         "name": "Lakehouse",
         "body": {
-          "$ref": "#/241"
+          "$ref": "#/274"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -4560,6 +5524,20 @@
         "$type": "ObjectType",
         "name": "Map",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -4583,14 +5561,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -4622,7 +5600,7 @@
         "$type": "ResourceType",
         "name": "Map",
         "body": {
-          "$ref": "#/243"
+          "$ref": "#/276"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -4633,11 +5611,25 @@
         "properties": {
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 2,
             "description": "Not supported for MLExperiment items."
           },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -4661,7 +5653,7 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
@@ -4693,7 +5685,7 @@
         "$type": "ResourceType",
         "name": "MLExperiment",
         "body": {
-          "$ref": "#/245"
+          "$ref": "#/278"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -4704,11 +5696,25 @@
         "properties": {
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 2,
             "description": "Not supported for MLModel items."
           },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -4732,7 +5738,7 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
@@ -4764,7 +5770,7 @@
         "$type": "ResourceType",
         "name": "MLModel",
         "body": {
-          "$ref": "#/247"
+          "$ref": "#/280"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -4773,6 +5779,20 @@
         "$type": "ObjectType",
         "name": "MountedDataFactory",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -4796,14 +5816,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -4835,7 +5855,7 @@
         "$type": "ResourceType",
         "name": "MountedDataFactory",
         "body": {
-          "$ref": "#/249"
+          "$ref": "#/282"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -4844,6 +5864,20 @@
         "$type": "ObjectType",
         "name": "Notebook",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -4867,14 +5901,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -4906,7 +5940,7 @@
         "$type": "ResourceType",
         "name": "Notebook",
         "body": {
-          "$ref": "#/251"
+          "$ref": "#/284"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -4915,6 +5949,20 @@
         "$type": "ObjectType",
         "name": "Ontology",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -4938,14 +5986,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -4977,7 +6025,7 @@
         "$type": "ResourceType",
         "name": "Ontology",
         "body": {
-          "$ref": "#/253"
+          "$ref": "#/286"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -4986,6 +6034,20 @@
         "$type": "ObjectType",
         "name": "PaginatedReport",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -5009,14 +6071,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -5048,7 +6110,7 @@
         "$type": "ResourceType",
         "name": "PaginatedReport",
         "body": {
-          "$ref": "#/255"
+          "$ref": "#/288"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -5057,6 +6119,20 @@
         "$type": "ObjectType",
         "name": "Reflex",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -5080,14 +6156,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -5119,7 +6195,7 @@
         "$type": "ResourceType",
         "name": "Reflex",
         "body": {
-          "$ref": "#/257"
+          "$ref": "#/290"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -5128,6 +6204,20 @@
         "$type": "ObjectType",
         "name": "Report",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -5151,14 +6241,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -5190,7 +6280,7 @@
         "$type": "ResourceType",
         "name": "Report",
         "body": {
-          "$ref": "#/259"
+          "$ref": "#/292"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -5199,6 +6289,20 @@
         "$type": "ObjectType",
         "name": "SemanticModel",
         "properties": {
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
+          },
           "displayName": {
             "type": {
               "$ref": "#/0"
@@ -5222,14 +6326,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -5261,7 +6365,7 @@
         "$type": "ResourceType",
         "name": "SemanticModel",
         "body": {
-          "$ref": "#/261"
+          "$ref": "#/294"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -5274,7 +6378,7 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/263"
+            "$ref": "#/296"
           }
         ]
       },
@@ -5285,7 +6389,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/264"
+            "$ref": "#/297"
           }
         ]
       },
@@ -5297,7 +6401,7 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/266"
+            "$ref": "#/299"
           }
         ]
       },
@@ -5313,10 +6417,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/268"
+            "$ref": "#/301"
           },
           {
-            "$ref": "#/269"
+            "$ref": "#/302"
           }
         ]
       },
@@ -5326,14 +6430,14 @@
         "properties": {
           "attributeName": {
             "type": {
-              "$ref": "#/270"
+              "$ref": "#/303"
             },
             "flags": 1,
             "description": "The name of the attribute being evaluated for access permissions"
           },
           "attributeValueIncludedIn": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 1,
             "description": "The allowed values for this attribute"
@@ -5343,7 +6447,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/271"
+          "$ref": "#/304"
         }
       },
       {
@@ -5354,7 +6458,7 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/273"
+            "$ref": "#/306"
           }
         ]
       },
@@ -5366,14 +6470,14 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/275"
+            "$ref": "#/308"
           }
         ]
       },
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/276"
+          "$ref": "#/309"
         }
       },
       {
@@ -5389,21 +6493,21 @@
           },
           "columnNames": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 1,
             "description": "The case-sensitive column names the constraint applies to. Use '*' to indicate all columns"
           },
           "columnEffect": {
             "type": {
-              "$ref": "#/274"
+              "$ref": "#/307"
             },
             "flags": 1,
             "description": "The effect given to the specified column names"
           },
           "columnAction": {
             "type": {
-              "$ref": "#/277"
+              "$ref": "#/310"
             },
             "flags": 1,
             "description": "The actions applied to the column names"
@@ -5413,7 +6517,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/278"
+          "$ref": "#/311"
         }
       },
       {
@@ -5439,7 +6543,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/280"
+          "$ref": "#/313"
         }
       },
       {
@@ -5448,14 +6552,14 @@
         "properties": {
           "columns": {
             "type": {
-              "$ref": "#/279"
+              "$ref": "#/312"
             },
             "flags": 0,
             "description": "Column-level constraints applied to one or more tables in the data access role"
           },
           "rows": {
             "type": {
-              "$ref": "#/281"
+              "$ref": "#/314"
             },
             "flags": 0,
             "description": "Row-level constraints applied to one or more tables in the data access role"
@@ -5468,21 +6572,21 @@
         "properties": {
           "effect": {
             "type": {
-              "$ref": "#/267"
+              "$ref": "#/300"
             },
             "flags": 1,
             "description": "The effect that this rule has on access to the data resource"
           },
           "permission": {
             "type": {
-              "$ref": "#/272"
+              "$ref": "#/305"
             },
             "flags": 1,
             "description": "The permissions defined by attribute name and values"
           },
           "constraints": {
             "type": {
-              "$ref": "#/282"
+              "$ref": "#/315"
             },
             "flags": 0,
             "description": "Row or column level constraints applied to tables as part of this rule. If omitted, no constraints apply"
@@ -5492,7 +6596,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/283"
+          "$ref": "#/316"
         }
       },
       {
@@ -5523,29 +6627,29 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/285"
+            "$ref": "#/318"
           },
           {
-            "$ref": "#/286"
+            "$ref": "#/319"
           },
           {
-            "$ref": "#/287"
+            "$ref": "#/320"
           },
           {
-            "$ref": "#/288"
+            "$ref": "#/321"
           },
           {
-            "$ref": "#/289"
+            "$ref": "#/322"
           },
           {
-            "$ref": "#/290"
+            "$ref": "#/323"
           }
         ]
       },
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/291"
+          "$ref": "#/324"
         }
       },
       {
@@ -5554,7 +6658,7 @@
         "properties": {
           "itemAccess": {
             "type": {
-              "$ref": "#/292"
+              "$ref": "#/325"
             },
             "flags": 1,
             "description": "The permissions granted for the item"
@@ -5571,7 +6675,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/293"
+          "$ref": "#/326"
         }
       },
       {
@@ -5594,16 +6698,16 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/295"
+            "$ref": "#/328"
           },
           {
-            "$ref": "#/296"
+            "$ref": "#/329"
           },
           {
-            "$ref": "#/297"
+            "$ref": "#/330"
           },
           {
-            "$ref": "#/298"
+            "$ref": "#/331"
           }
         ]
       },
@@ -5620,7 +6724,7 @@
           },
           "objectType": {
             "type": {
-              "$ref": "#/299"
+              "$ref": "#/332"
             },
             "flags": 1,
             "description": "The type of Microsoft Entra object"
@@ -5637,7 +6741,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/300"
+          "$ref": "#/333"
         }
       },
       {
@@ -5646,14 +6750,14 @@
         "properties": {
           "fabricItemMembers": {
             "type": {
-              "$ref": "#/294"
+              "$ref": "#/327"
             },
             "flags": 0,
             "description": "Fabric-scoped members with path-based access"
           },
           "microsoftEntraMembers": {
             "type": {
-              "$ref": "#/301"
+              "$ref": "#/334"
             },
             "flags": 0,
             "description": "Microsoft Entra ID members"
@@ -5666,21 +6770,21 @@
         "properties": {
           "kind": {
             "type": {
-              "$ref": "#/265"
+              "$ref": "#/298"
             },
             "flags": 0,
             "description": "The kind of the data access role"
           },
           "decisionRules": {
             "type": {
-              "$ref": "#/284"
+              "$ref": "#/317"
             },
             "flags": 1,
             "description": "The permissions that make up the data access role"
           },
           "members": {
             "type": {
-              "$ref": "#/302"
+              "$ref": "#/335"
             },
             "flags": 1,
             "description": "The members of the role"
@@ -5712,7 +6816,7 @@
         "$type": "ResourceType",
         "name": "OneLakeDataAccessSecurity",
         "body": {
-          "$ref": "#/303"
+          "$ref": "#/336"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -5744,7 +6848,7 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 2,
             "description": "The IDs of the tags applied to the item"
@@ -5776,7 +6880,7 @@
         "$type": "ResourceType",
         "name": "Dashboard",
         "body": {
-          "$ref": "#/305"
+          "$ref": "#/338"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -5808,7 +6912,7 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 2,
             "description": "The IDs of the tags applied to the item"
@@ -5840,7 +6944,7 @@
         "$type": "ResourceType",
         "name": "Datamart",
         "body": {
-          "$ref": "#/307"
+          "$ref": "#/340"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -5872,7 +6976,7 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 2,
             "description": "The IDs of the tags applied to the item"
@@ -5904,7 +7008,7 @@
         "$type": "ResourceType",
         "name": "MirroredWarehouse",
         "body": {
-          "$ref": "#/309"
+          "$ref": "#/342"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -5929,16 +7033,16 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/311"
+            "$ref": "#/344"
           },
           {
-            "$ref": "#/312"
+            "$ref": "#/345"
           },
           {
-            "$ref": "#/313"
+            "$ref": "#/346"
           },
           {
-            "$ref": "#/314"
+            "$ref": "#/347"
           }
         ]
       },
@@ -5949,7 +7053,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/315"
+            "$ref": "#/348"
           }
         ]
       },
@@ -6209,63 +7313,63 @@
         "properties": {
           "oneLake": {
             "type": {
-              "$ref": "#/317"
+              "$ref": "#/350"
             },
             "flags": 0,
             "description": "An object containing the properties of the target OneLake data source"
           },
           "adlsGen2": {
             "type": {
-              "$ref": "#/318"
+              "$ref": "#/351"
             },
             "flags": 0,
             "description": "An object containing the properties of the target ADLS Gen2 data source"
           },
           "amazonS3": {
             "type": {
-              "$ref": "#/319"
+              "$ref": "#/352"
             },
             "flags": 0,
             "description": "An object containing the properties of the target Amazon S3 data source"
           },
           "googleCloudStorage": {
             "type": {
-              "$ref": "#/320"
+              "$ref": "#/353"
             },
             "flags": 0,
             "description": "An object containing the properties of the target Google Cloud Storage data source"
           },
           "s3Compatible": {
             "type": {
-              "$ref": "#/321"
+              "$ref": "#/354"
             },
             "flags": 0,
             "description": "An object containing the properties of the target S3 compatible data source"
           },
           "dataverse": {
             "type": {
-              "$ref": "#/322"
+              "$ref": "#/355"
             },
             "flags": 0,
             "description": "An object containing the properties of the target Dataverse data source"
           },
           "azureBlobStorage": {
             "type": {
-              "$ref": "#/323"
+              "$ref": "#/356"
             },
             "flags": 0,
             "description": "An object containing the properties of the target Azure Blob Storage data source"
           },
           "oneDriveSharePoint": {
             "type": {
-              "$ref": "#/324"
+              "$ref": "#/357"
             },
             "flags": 0,
             "description": "An object containing the properties of the target OneDrive for Business & SharePoint Online data source"
           },
           "externalDataShare": {
             "type": {
-              "$ref": "#/325"
+              "$ref": "#/358"
             },
             "flags": 2,
             "description": "An object containing the properties of the target external data share"
@@ -6285,14 +7389,14 @@
         "properties": {
           "shortcutConflictPolicy": {
             "type": {
-              "$ref": "#/316"
+              "$ref": "#/349"
             },
             "flags": 0,
             "description": "The action to take when a shortcut with the same name and path already exists. Defaults to Abort"
           },
           "target": {
             "type": {
-              "$ref": "#/326"
+              "$ref": "#/359"
             },
             "flags": 1,
             "description": "The target datasource. Must specify exactly one of the supported destinations"
@@ -6331,7 +7435,7 @@
         "$type": "ResourceType",
         "name": "Shortcut",
         "body": {
-          "$ref": "#/327"
+          "$ref": "#/360"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -6344,7 +7448,7 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/329"
+            "$ref": "#/362"
           }
         ]
       },
@@ -6356,7 +7460,7 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/331"
+            "$ref": "#/364"
           }
         ]
       },
@@ -6384,19 +7488,19 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/333"
+            "$ref": "#/366"
           },
           {
-            "$ref": "#/334"
+            "$ref": "#/367"
           },
           {
-            "$ref": "#/335"
+            "$ref": "#/368"
           },
           {
-            "$ref": "#/336"
+            "$ref": "#/369"
           },
           {
-            "$ref": "#/337"
+            "$ref": "#/370"
           }
         ]
       },
@@ -6413,14 +7517,14 @@
           },
           "minNodeCount": {
             "type": {
-              "$ref": "#/148"
+              "$ref": "#/92"
             },
             "flags": 1,
             "description": "The minimum node count"
           },
           "maxNodeCount": {
             "type": {
-              "$ref": "#/148"
+              "$ref": "#/92"
             },
             "flags": 1,
             "description": "The maximum node count"
@@ -6440,14 +7544,14 @@
           },
           "minExecutors": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The minimum executors. Required when enabled is true"
           },
           "maxExecutors": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The maximum executors. Required when enabled is true"
@@ -6467,35 +7571,35 @@
           },
           "type": {
             "type": {
-              "$ref": "#/330"
+              "$ref": "#/363"
             },
             "flags": 1,
             "description": "The Spark Custom Pool type"
           },
           "nodeFamily": {
             "type": {
-              "$ref": "#/332"
+              "$ref": "#/365"
             },
             "flags": 1,
             "description": "The node family"
           },
           "nodeSize": {
             "type": {
-              "$ref": "#/338"
+              "$ref": "#/371"
             },
             "flags": 1,
             "description": "The node size"
           },
           "autoScale": {
             "type": {
-              "$ref": "#/339"
+              "$ref": "#/372"
             },
             "flags": 1,
             "description": "Auto-scale properties"
           },
           "dynamicExecutorAllocation": {
             "type": {
-              "$ref": "#/340"
+              "$ref": "#/373"
             },
             "flags": 1,
             "description": "Dynamic executor allocation properties"
@@ -6520,7 +7624,7 @@
         "$type": "ResourceType",
         "name": "SparkCustomPool",
         "body": {
-          "$ref": "#/341"
+          "$ref": "#/374"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -6538,14 +7642,14 @@
           },
           "minExecutors": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The minimum executors. Must be set together with maxExecutors"
           },
           "maxExecutors": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The maximum executors. Must be set together with minExecutors"
@@ -6564,10 +7668,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/344"
+            "$ref": "#/377"
           },
           {
-            "$ref": "#/345"
+            "$ref": "#/378"
           }
         ]
       },
@@ -6578,7 +7682,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/346"
+            "$ref": "#/379"
           }
         ]
       },
@@ -6602,7 +7706,7 @@
           },
           "type": {
             "type": {
-              "$ref": "#/347"
+              "$ref": "#/380"
             },
             "flags": 0,
             "description": "The pool type. Must be set together with name"
@@ -6629,10 +7733,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/350"
+            "$ref": "#/383"
           },
           {
-            "$ref": "#/351"
+            "$ref": "#/384"
           }
         ]
       },
@@ -6642,7 +7746,7 @@
         "properties": {
           "driverCores": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "Spark driver cores. Must be one of: 4, 8, 16, 32, 64"
@@ -6656,7 +7760,7 @@
           },
           "executorCores": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "Spark executor cores. Must be one of: 4, 8, 16, 32, 64"
@@ -6677,21 +7781,21 @@
           },
           "dynamicExecutorAllocation": {
             "type": {
-              "$ref": "#/343"
+              "$ref": "#/376"
             },
             "flags": 0,
             "description": "Dynamic Executor Allocation properties"
           },
           "pool": {
             "type": {
-              "$ref": "#/348"
+              "$ref": "#/381"
             },
             "flags": 0,
             "description": "The environment pool"
           },
           "sparkProperties": {
             "type": {
-              "$ref": "#/349"
+              "$ref": "#/382"
             },
             "flags": 0,
             "description": "A map of key/value pairs of Spark properties. Keys must start with 'spark.' and contain no white spaces"
@@ -6712,7 +7816,7 @@
           },
           "publicationStatus": {
             "type": {
-              "$ref": "#/352"
+              "$ref": "#/385"
             },
             "flags": 17,
             "description": "The publication status"
@@ -6723,7 +7827,7 @@
         "$type": "ResourceType",
         "name": "SparkEnvironmentSettings",
         "body": {
-          "$ref": "#/353"
+          "$ref": "#/386"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -6738,6 +7842,20 @@
             },
             "flags": 2,
             "description": "OneLake path to the Spark Job Definition root directory"
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
           },
           "displayName": {
             "type": {
@@ -6762,14 +7880,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -6801,7 +7919,7 @@
         "$type": "ResourceType",
         "name": "SparkJobDefinition",
         "body": {
-          "$ref": "#/355"
+          "$ref": "#/388"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -6872,7 +7990,7 @@
           },
           "sessionTimeoutInMinutes": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The time, in minutes, to terminate inactive Spark sessions. The maximum is 20160 (14 days)"
@@ -6891,10 +8009,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/361"
+            "$ref": "#/394"
           },
           {
-            "$ref": "#/362"
+            "$ref": "#/395"
           }
         ]
       },
@@ -6905,7 +8023,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/363"
+            "$ref": "#/396"
           }
         ]
       },
@@ -6929,7 +8047,7 @@
           },
           "type": {
             "type": {
-              "$ref": "#/364"
+              "$ref": "#/397"
             },
             "flags": 0,
             "description": "The pool type"
@@ -6942,14 +8060,14 @@
         "properties": {
           "maxNodeCount": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The maximum node count"
           },
           "maxExecutors": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The maximum executor count"
@@ -6969,14 +8087,14 @@
           },
           "defaultPool": {
             "type": {
-              "$ref": "#/365"
+              "$ref": "#/398"
             },
             "flags": 0,
             "description": "The default pool for the workspace"
           },
           "starterPool": {
             "type": {
-              "$ref": "#/366"
+              "$ref": "#/399"
             },
             "flags": 0,
             "description": "The starter pool configuration for the workspace"
@@ -6989,35 +8107,35 @@
         "properties": {
           "automaticLog": {
             "type": {
-              "$ref": "#/357"
+              "$ref": "#/390"
             },
             "flags": 0,
             "description": "Automatic log properties"
           },
           "environment": {
             "type": {
-              "$ref": "#/358"
+              "$ref": "#/391"
             },
             "flags": 0,
             "description": "Environment properties"
           },
           "highConcurrency": {
             "type": {
-              "$ref": "#/359"
+              "$ref": "#/392"
             },
             "flags": 0,
             "description": "High concurrency properties"
           },
           "job": {
             "type": {
-              "$ref": "#/360"
+              "$ref": "#/393"
             },
             "flags": 0,
             "description": "Job properties"
           },
           "pool": {
             "type": {
-              "$ref": "#/367"
+              "$ref": "#/400"
             },
             "flags": 0,
             "description": "Pool properties"
@@ -7035,7 +8153,7 @@
         "$type": "ResourceType",
         "name": "SparkWorkspaceSettings",
         "body": {
-          "$ref": "#/368"
+          "$ref": "#/401"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -7056,13 +8174,13 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/370"
+            "$ref": "#/403"
           },
           {
-            "$ref": "#/371"
+            "$ref": "#/404"
           },
           {
-            "$ref": "#/372"
+            "$ref": "#/405"
           }
         ]
       },
@@ -7092,7 +8210,7 @@
         "properties": {
           "creationMode": {
             "type": {
-              "$ref": "#/373"
+              "$ref": "#/406"
             },
             "flags": 1,
             "description": "The creation mode of the SQL database"
@@ -7106,7 +8224,7 @@
           },
           "backupRetentionDays": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The backup retention period in days. Minimum 1, maximum 35."
@@ -7127,7 +8245,7 @@
           },
           "sourceDatabaseReference": {
             "type": {
-              "$ref": "#/374"
+              "$ref": "#/407"
             },
             "flags": 0,
             "description": "The source database to restore from. Applies when creationMode is 'Restore'."
@@ -7140,7 +8258,7 @@
         "properties": {
           "configuration": {
             "type": {
-              "$ref": "#/375"
+              "$ref": "#/408"
             },
             "flags": 0,
             "description": "The SQL Database creation configuration. Changing this forces recreation of the SQL Database."
@@ -7182,7 +8300,7 @@
           },
           "backupRetentionDays": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 2,
             "description": "The backup retention period in days"
@@ -7193,6 +8311,20 @@
             },
             "flags": 2,
             "description": "The collation of the database"
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
           },
           "displayName": {
             "type": {
@@ -7217,14 +8349,14 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
           },
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 0,
             "description": "The item definition"
@@ -7256,7 +8388,7 @@
         "$type": "ResourceType",
         "name": "SQLDatabase",
         "body": {
-          "$ref": "#/376"
+          "$ref": "#/409"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -7273,10 +8405,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/378"
+            "$ref": "#/411"
           },
           {
-            "$ref": "#/379"
+            "$ref": "#/412"
           }
         ]
       },
@@ -7286,7 +8418,7 @@
         "properties": {
           "type": {
             "type": {
-              "$ref": "#/380"
+              "$ref": "#/413"
             },
             "flags": 1,
             "description": "The tag scope type"
@@ -7313,7 +8445,7 @@
           },
           "scope": {
             "type": {
-              "$ref": "#/381"
+              "$ref": "#/414"
             },
             "flags": 0,
             "description": "The tag scope. Defaults to tenant scope when not specified. The scope cannot be changed after creation."
@@ -7331,7 +8463,7 @@
         "$type": "ResourceType",
         "name": "Tag",
         "body": {
-          "$ref": "#/382"
+          "$ref": "#/415"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -7348,10 +8480,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/384"
+            "$ref": "#/417"
           },
           {
-            "$ref": "#/385"
+            "$ref": "#/418"
           }
         ]
       },
@@ -7362,7 +8494,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/386"
+            "$ref": "#/419"
           }
         ]
       },
@@ -7389,7 +8521,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/388"
+          "$ref": "#/421"
         }
       },
       {
@@ -7416,19 +8548,19 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/390"
+            "$ref": "#/423"
           },
           {
-            "$ref": "#/391"
+            "$ref": "#/424"
           },
           {
-            "$ref": "#/392"
+            "$ref": "#/425"
           },
           {
-            "$ref": "#/393"
+            "$ref": "#/426"
           },
           {
-            "$ref": "#/394"
+            "$ref": "#/427"
           }
         ]
       },
@@ -7439,7 +8571,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/395"
+            "$ref": "#/428"
           }
         ]
       },
@@ -7456,7 +8588,7 @@
           },
           "type": {
             "type": {
-              "$ref": "#/396"
+              "$ref": "#/429"
             },
             "flags": 0,
             "description": "The type of the property"
@@ -7473,7 +8605,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/397"
+          "$ref": "#/430"
         }
       },
       {
@@ -7510,28 +8642,28 @@
           },
           "deleteBehaviour": {
             "type": {
-              "$ref": "#/387"
+              "$ref": "#/420"
             },
             "flags": 0,
-            "description": "Whether the tenant setting is disabled when this resource is deleted. Defaults to NoChange. NOTE: not currently enforced - the resource handler framework does not pass properties to Delete, so this value cannot be read at delete time; the setting is always left unchanged"
+            "description": "Only NoChange (the default) is supported. Deletion leaves the setting unchanged. Disable is rejected; deploy enabled: false instead."
           },
           "enabledSecurityGroups": {
             "type": {
-              "$ref": "#/389"
+              "$ref": "#/422"
             },
             "flags": 0,
             "description": "A list of enabled security groups"
           },
           "excludedSecurityGroups": {
             "type": {
-              "$ref": "#/389"
+              "$ref": "#/422"
             },
             "flags": 0,
             "description": "A list of excluded security groups"
           },
           "properties": {
             "type": {
-              "$ref": "#/398"
+              "$ref": "#/431"
             },
             "flags": 0,
             "description": "Tenant setting properties"
@@ -7570,7 +8702,7 @@
         "$type": "ResourceType",
         "name": "TenantSetting",
         "body": {
-          "$ref": "#/399"
+          "$ref": "#/432"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -7587,10 +8719,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/401"
+            "$ref": "#/434"
           },
           {
-            "$ref": "#/402"
+            "$ref": "#/435"
           }
         ]
       },
@@ -7600,7 +8732,7 @@
         "properties": {
           "collationType": {
             "type": {
-              "$ref": "#/403"
+              "$ref": "#/436"
             },
             "flags": 1,
             "description": "The collation type of the warehouse"
@@ -7614,7 +8746,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/403"
+            "$ref": "#/436"
           }
         ]
       },
@@ -7624,14 +8756,14 @@
         "properties": {
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 2,
             "description": "Not supported for Warehouse items."
           },
           "configuration": {
             "type": {
-              "$ref": "#/404"
+              "$ref": "#/437"
             },
             "flags": 0,
             "description": "The Warehouse creation configuration. Changing this forces recreation of the Warehouse."
@@ -7659,10 +8791,24 @@
           },
           "collationType": {
             "type": {
-              "$ref": "#/405"
+              "$ref": "#/438"
             },
             "flags": 2,
             "description": "The collation type of the warehouse"
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
           },
           "displayName": {
             "type": {
@@ -7687,7 +8833,7 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
@@ -7719,7 +8865,7 @@
         "$type": "ResourceType",
         "name": "Warehouse",
         "body": {
-          "$ref": "#/406"
+          "$ref": "#/439"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -7750,14 +8896,14 @@
         "properties": {
           "definition": {
             "type": {
-              "$ref": "#/91"
+              "$ref": "#/76"
             },
             "flags": 2,
             "description": "Not supported for Warehouse Snapshot items."
           },
           "configuration": {
             "type": {
-              "$ref": "#/408"
+              "$ref": "#/441"
             },
             "flags": 1,
             "description": "The Warehouse Snapshot creation configuration"
@@ -7768,6 +8914,20 @@
             },
             "flags": 2,
             "description": "The SQL connection string connected to the workspace containing this Warehouse Snapshot"
+          },
+          "existingId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Target a specific item in this workspace, for example when renaming it."
+          },
+          "moveToRoot": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Move the item to the workspace root. Cannot be combined with folderId."
           },
           "displayName": {
             "type": {
@@ -7792,7 +8952,7 @@
           },
           "tags": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The IDs of the tags applied to the item. Tags applied outside of Bicep are left untouched when this is not set."
@@ -7824,7 +8984,7 @@
         "$type": "ResourceType",
         "name": "WarehouseSnapshot",
         "body": {
-          "$ref": "#/409"
+          "$ref": "#/442"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -7841,10 +9001,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/411"
+            "$ref": "#/444"
           },
           {
-            "$ref": "#/412"
+            "$ref": "#/445"
           }
         ]
       },
@@ -7855,7 +9015,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/413"
+            "$ref": "#/446"
           }
         ]
       },
@@ -7865,21 +9025,21 @@
         "properties": {
           "state": {
             "type": {
-              "$ref": "#/414"
+              "$ref": "#/447"
             },
             "flags": 0,
             "description": "The audit settings state. Defaults to 'Disabled' when not specified"
           },
           "retentionDays": {
             "type": {
-              "$ref": "#/149"
+              "$ref": "#/93"
             },
             "flags": 0,
             "description": "The retention period in days. '0' indicates an indefinite retention period. Defaults to '0' when not specified"
           },
           "auditActionsAndGroups": {
             "type": {
-              "$ref": "#/88"
+              "$ref": "#/73"
             },
             "flags": 0,
             "description": "The audit actions and groups to capture. Defaults to the standard database authentication and batch completion groups when not specified"
@@ -7904,7 +9064,7 @@
         "$type": "ResourceType",
         "name": "WarehouseSqlAuditSettings",
         "body": {
-          "$ref": "#/415"
+          "$ref": "#/448"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -7921,10 +9081,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/417"
+            "$ref": "#/450"
           },
           {
-            "$ref": "#/418"
+            "$ref": "#/451"
           }
         ]
       },
@@ -7934,7 +9094,7 @@
         "properties": {
           "gitProviderType": {
             "type": {
-              "$ref": "#/419"
+              "$ref": "#/452"
             },
             "flags": 1,
             "description": "The Git provider type. Changing this forces the connection to be recreated."
@@ -7995,10 +9155,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/421"
+            "$ref": "#/454"
           },
           {
-            "$ref": "#/422"
+            "$ref": "#/455"
           }
         ]
       },
@@ -8008,7 +9168,7 @@
         "properties": {
           "source": {
             "type": {
-              "$ref": "#/423"
+              "$ref": "#/456"
             },
             "flags": 1,
             "description": "The Git credentials source. 'Automatic' is only supported for Azure DevOps."
@@ -8038,13 +9198,13 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/425"
+            "$ref": "#/458"
           },
           {
-            "$ref": "#/426"
+            "$ref": "#/459"
           },
           {
-            "$ref": "#/427"
+            "$ref": "#/460"
           }
         ]
       },
@@ -8077,13 +9237,13 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/430"
+            "$ref": "#/463"
           },
           {
-            "$ref": "#/431"
+            "$ref": "#/464"
           },
           {
-            "$ref": "#/432"
+            "$ref": "#/465"
           }
         ]
       },
@@ -8094,7 +9254,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/433"
+            "$ref": "#/466"
           }
         ]
       },
@@ -8124,42 +9284,42 @@
         "properties": {
           "gitProviderDetails": {
             "type": {
-              "$ref": "#/420"
+              "$ref": "#/453"
             },
             "flags": 1,
             "description": "The Git provider details. Changing these forces the connection to be recreated."
           },
           "gitCredentials": {
             "type": {
-              "$ref": "#/424"
+              "$ref": "#/457"
             },
             "flags": 1,
             "description": "The Git credentials details"
           },
           "initializationStrategy": {
             "type": {
-              "$ref": "#/428"
+              "$ref": "#/461"
             },
             "flags": 1,
             "description": "The strategy used to reconcile the workspace and the repository when the connection is initialized"
           },
           "options": {
             "type": {
-              "$ref": "#/429"
+              "$ref": "#/462"
             },
             "flags": 0,
             "description": "Options applied to the initial sync from Git"
           },
           "gitConnectionState": {
             "type": {
-              "$ref": "#/434"
+              "$ref": "#/467"
             },
             "flags": 2,
             "description": "The Git connection state"
           },
           "gitSyncDetails": {
             "type": {
-              "$ref": "#/435"
+              "$ref": "#/468"
             },
             "flags": 2,
             "description": "Details of the last sync between the workspace and the repository"
@@ -8177,7 +9337,7 @@
         "$type": "ResourceType",
         "name": "WorkspaceGit",
         "body": {
-          "$ref": "#/436"
+          "$ref": "#/469"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -8194,10 +9354,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/438"
+            "$ref": "#/471"
           },
           {
-            "$ref": "#/439"
+            "$ref": "#/472"
           }
         ]
       },
@@ -8207,7 +9367,7 @@
         "properties": {
           "defaultAction": {
             "type": {
-              "$ref": "#/440"
+              "$ref": "#/473"
             },
             "flags": 1,
             "description": "The default policy for Git-related outbound access from the workspace to public networks"
@@ -8225,7 +9385,7 @@
         "$type": "ResourceType",
         "name": "WorkspaceGitOutboundPolicy",
         "body": {
-          "$ref": "#/441"
+          "$ref": "#/474"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -8254,19 +9414,19 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/443"
+            "$ref": "#/476"
           },
           {
-            "$ref": "#/444"
+            "$ref": "#/477"
           },
           {
-            "$ref": "#/445"
+            "$ref": "#/478"
           },
           {
-            "$ref": "#/446"
+            "$ref": "#/479"
           },
           {
-            "$ref": "#/447"
+            "$ref": "#/480"
           }
         ]
       },
@@ -8277,7 +9437,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/448"
+            "$ref": "#/481"
           }
         ]
       },
@@ -8301,16 +9461,16 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/450"
+            "$ref": "#/483"
           },
           {
-            "$ref": "#/451"
+            "$ref": "#/484"
           },
           {
-            "$ref": "#/452"
+            "$ref": "#/485"
           },
           {
-            "$ref": "#/453"
+            "$ref": "#/486"
           }
         ]
       },
@@ -8321,7 +9481,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/454"
+            "$ref": "#/487"
           }
         ]
       },
@@ -8331,7 +9491,7 @@
         "properties": {
           "status": {
             "type": {
-              "$ref": "#/455"
+              "$ref": "#/488"
             },
             "flags": 2,
             "description": "The status of the private endpoint connection"
@@ -8386,14 +9546,14 @@
           },
           "provisioningState": {
             "type": {
-              "$ref": "#/449"
+              "$ref": "#/482"
             },
             "flags": 2,
             "description": "The provisioning state of the endpoint"
           },
           "connectionState": {
             "type": {
-              "$ref": "#/456"
+              "$ref": "#/489"
             },
             "flags": 2,
             "description": "The endpoint connection state of the provisioned endpoint"
@@ -8418,7 +9578,7 @@
         "$type": "ResourceType",
         "name": "WorkspaceManagedPrivateEndpoint",
         "body": {
-          "$ref": "#/457"
+          "$ref": "#/490"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -8430,7 +9590,7 @@
             "$ref": "#/4"
           },
           {
-            "$ref": "#/440"
+            "$ref": "#/473"
           }
         ]
       },
@@ -8440,7 +9600,7 @@
         "properties": {
           "defaultAction": {
             "type": {
-              "$ref": "#/459"
+              "$ref": "#/492"
             },
             "flags": 0,
             "description": "The default policy for workspace access from public networks"
@@ -8453,7 +9613,7 @@
         "properties": {
           "publicAccessRules": {
             "type": {
-              "$ref": "#/460"
+              "$ref": "#/493"
             },
             "flags": 0,
             "description": "The policy for inbound communication to the workspace from public networks"
@@ -8466,7 +9626,7 @@
         "properties": {
           "publicAccessRules": {
             "type": {
-              "$ref": "#/460"
+              "$ref": "#/493"
             },
             "flags": 0,
             "description": "The policy for outbound communication from the workspace to public networks"
@@ -8479,14 +9639,14 @@
         "properties": {
           "inbound": {
             "type": {
-              "$ref": "#/461"
+              "$ref": "#/494"
             },
             "flags": 0,
             "description": "The policy for all inbound communication to the workspace"
           },
           "outbound": {
             "type": {
-              "$ref": "#/462"
+              "$ref": "#/495"
             },
             "flags": 0,
             "description": "The policy for all outbound communication from the workspace"
@@ -8504,7 +9664,7 @@
         "$type": "ResourceType",
         "name": "WorkspaceNetworkCommunicationPolicy",
         "body": {
-          "$ref": "#/463"
+          "$ref": "#/496"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -8521,10 +9681,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/465"
+            "$ref": "#/498"
           },
           {
-            "$ref": "#/466"
+            "$ref": "#/499"
           }
         ]
       },
@@ -8544,7 +9704,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/468"
+          "$ref": "#/501"
         }
       },
       {
@@ -8563,7 +9723,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/470"
+          "$ref": "#/503"
         }
       },
       {
@@ -8579,21 +9739,21 @@
           },
           "defaultAction": {
             "type": {
-              "$ref": "#/467"
+              "$ref": "#/500"
             },
             "flags": 1,
             "description": "The default outbound access behavior for this connection type"
           },
           "allowedEndpoints": {
             "type": {
-              "$ref": "#/469"
+              "$ref": "#/502"
             },
             "flags": 0,
             "description": "The explicitly permitted external endpoints for this connection type. Only applicable to endpoint-based connection types"
           },
           "allowedWorkspaces": {
             "type": {
-              "$ref": "#/471"
+              "$ref": "#/504"
             },
             "flags": 0,
             "description": "The workspaces explicitly permitted for outbound communication for this connection type. Only applicable to Lakehouse, Warehouse, FabricSql, and PowerPlatformDataflows"
@@ -8603,7 +9763,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/472"
+          "$ref": "#/505"
         }
       },
       {
@@ -8612,14 +9772,14 @@
         "properties": {
           "defaultAction": {
             "type": {
-              "$ref": "#/467"
+              "$ref": "#/500"
             },
             "flags": 1,
             "description": "The default behavior for cloud connection types not explicitly listed in rules"
           },
           "rules": {
             "type": {
-              "$ref": "#/473"
+              "$ref": "#/506"
             },
             "flags": 0,
             "description": "The rules that define outbound access behavior for specific cloud connection types"
@@ -8637,7 +9797,7 @@
         "$type": "ResourceType",
         "name": "WorkspaceOutboundCloudConnectionRules",
         "body": {
-          "$ref": "#/474"
+          "$ref": "#/507"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -8654,10 +9814,10 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/476"
+            "$ref": "#/509"
           },
           {
-            "$ref": "#/477"
+            "$ref": "#/510"
           }
         ]
       },
@@ -8677,7 +9837,7 @@
       {
         "$type": "ArrayType",
         "itemType": {
-          "$ref": "#/479"
+          "$ref": "#/512"
         }
       },
       {
@@ -8686,14 +9846,14 @@
         "properties": {
           "defaultAction": {
             "type": {
-              "$ref": "#/478"
+              "$ref": "#/511"
             },
             "flags": 1,
             "description": "The default behavior for gateways not explicitly listed in allowedGateways"
           },
           "allowedGateways": {
             "type": {
-              "$ref": "#/480"
+              "$ref": "#/513"
             },
             "flags": 0,
             "description": "The set of gateways that are explicitly allowed for outbound access from the workspace"
@@ -8711,7 +9871,7 @@
         "$type": "ResourceType",
         "name": "WorkspaceOutboundGatewayRules",
         "body": {
-          "$ref": "#/481"
+          "$ref": "#/514"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -8736,16 +9896,16 @@
         "$type": "UnionType",
         "elements": [
           {
-            "$ref": "#/483"
+            "$ref": "#/516"
           },
           {
-            "$ref": "#/484"
+            "$ref": "#/517"
           },
           {
-            "$ref": "#/485"
+            "$ref": "#/518"
           },
           {
-            "$ref": "#/486"
+            "$ref": "#/519"
           }
         ]
       },
@@ -8755,14 +9915,14 @@
         "properties": {
           "principal": {
             "type": {
-              "$ref": "#/81"
+              "$ref": "#/118"
             },
             "flags": 1,
             "description": "The principal"
           },
           "role": {
             "type": {
-              "$ref": "#/487"
+              "$ref": "#/520"
             },
             "flags": 1,
             "description": "The workspace role of the principal"
@@ -8787,7 +9947,7 @@
         "$type": "ResourceType",
         "name": "WorkspaceRoleAssignment",
         "body": {
-          "$ref": "#/488"
+          "$ref": "#/521"
         },
         "readableScopes": 31,
         "writableScopes": 31
@@ -8798,10 +9958,24 @@
         "properties": {
           "accessToken": {
             "type": {
-              "$ref": "#/48"
+              "$ref": "#/49"
             },
-            "flags": 1,
-            "description": "A Microsoft Entra access token for the Fabric API"
+            "flags": 0,
+            "description": "A Microsoft Entra access token for the Fabric API. Omit to use DefaultAzureCredential."
+          },
+          "useDefaultAzureCredential": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Use DefaultAzureCredential. Defaults to true when accessToken is omitted."
+          },
+          "includeDefinitions": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "Fetch public item definitions on reads for supported items. Defaults to false."
           }
         }
       }
@@ -8816,9 +9990,9 @@
     },
     {
       "title": "Medallion lakehouse",
-      "description": "Bronze, silver and gold lakehouses with an ingestion pipeline and a warehouse.",
+      "description": "Copy Azure SQL data into a bronze lakehouse with a Data Factory pipeline. The daily schedule is disabled by default.",
       "url": "https://github.com/anthony-c-martin/bicep-ext-fabric/blob/main/samples/medallion-lakehouse/main.bicep",
-      "content": "targetScope = 'local'\n\n@secure()\n@description('Microsoft Entra access token for https://api.fabric.microsoft.com.')\nparam fabricToken string\n\n@description('Display name of the Fabric workspace.')\nparam workspaceName string\n\nextension fabric with {\n  accessToken: fabricToken\n}\n\nresource workspace 'Workspace' = {\n  displayName: workspaceName\n  description: 'Medallion data engineering workspace managed with Bicep'\n}\n\nresource bronze 'Lakehouse' = {\n  workspaceId: workspace.id!\n  displayName: '${workspaceName}-bronze'\n  description: 'Bronze medallion layer'\n  configuration: {\n    enableSchemas: true\n  }\n}\n\nresource silver 'Lakehouse' = {\n  workspaceId: workspace.id!\n  displayName: '${workspaceName}-silver'\n  description: 'Silver medallion layer'\n  configuration: {\n    enableSchemas: true\n  }\n}\n\nresource gold 'Lakehouse' = {\n  workspaceId: workspace.id!\n  displayName: '${workspaceName}-gold'\n  description: 'Gold medallion layer'\n  configuration: {\n    enableSchemas: true\n  }\n}\n\nresource ingestionPipeline 'DataPipeline' = {\n  workspaceId: workspace.id!\n  displayName: '${workspaceName}-ingestion'\n  description: 'Ingests source data into the bronze lakehouse'\n  dependsOn: [\n    bronze\n    silver\n    gold\n  ]\n}\n\nresource warehouse 'Warehouse' = {\n  workspaceId: workspace.id!\n  displayName: '${workspaceName}-serving'\n  description: 'Serving layer for curated gold data'\n  configuration: {\n    collationType: 'Latin1_General_100_BIN2_UTF8'\n  }\n  dependsOn: [\n    gold\n  ]\n}\n\noutput workspaceId string? = workspace.id"
+      "content": "targetScope = 'local'\n\n@secure()\n@description('Microsoft Entra access token for https://api.fabric.microsoft.com.')\nparam fabricToken string\n\n@description('Display name of the Fabric workspace.')\nparam workspaceName string\n\n@description('Fabric capacity GUID where the workspace will run.')\nparam capacityId string\n\n@description('GUID of an existing Fabric Azure SQL Database connection with read access to the source table.')\nparam sqlConnectionId string\n\n@description('Azure SQL database containing the AdventureWorksLT sample data.')\nparam databaseName string = 'AdventureWorksLT'\n\nparam sourceSchema string = 'SalesLT'\nparam sourceTable string = 'ProductCategory'\n\n@description('UTC start of the daily ingestion schedule.')\nparam scheduleStart string = utcNow('yyyy-MM-ddTHH:mm:ssZ')\n\n@description('Enable daily ingestion. Each run overwrites the destination bronze table.')\nparam enableIngestion bool = false\n\nextension fabric with {\n  accessToken: fabricToken\n}\n\nresource workspace 'Workspace' = {\n  displayName: workspaceName\n  capacityId: capacityId\n  description: 'Medallion data engineering workspace managed with Bicep'\n}\n\nresource bronze 'Lakehouse' = {\n  workspaceId: workspace.id!\n  displayName: '${workspaceName}-bronze'\n  description: 'Bronze medallion layer'\n  configuration: {\n    enableSchemas: true\n  }\n}\n\nresource silver 'Lakehouse' = {\n  workspaceId: workspace.id!\n  displayName: '${workspaceName}-silver'\n  description: 'Silver medallion layer'\n  configuration: {\n    enableSchemas: true\n  }\n}\n\nresource gold 'Lakehouse' = {\n  workspaceId: workspace.id!\n  displayName: '${workspaceName}-gold'\n  description: 'Gold medallion layer'\n  configuration: {\n    enableSchemas: true\n  }\n}\n\nresource copyToBronze 'CopyJob' = {\n  workspaceId: workspace.id!\n  displayName: '${workspaceName}-copy-to-bronze'\n  configuration: {\n    source: {\n      azureSql: {\n        connectionId: sqlConnectionId\n        database: databaseName\n      }\n    }\n    destination: {\n      lakehouseId: bronze.id!\n    }\n    tables: [\n      {\n        sourceSchema: sourceSchema\n        sourceTable: sourceTable\n        destinationSchema: 'dbo'\n        writeBehavior: 'Overwrite'\n      }\n    ]\n  }\n}\n\nresource ingestionPipeline 'DataPipeline' = {\n  workspaceId: workspace.id!\n  displayName: '${workspaceName}-ingestion'\n  description: 'Ingests source data into the bronze lakehouse'\n  activities: [\n    {\n      name: 'IngestBronze'\n      type: 'InvokeCopyJob'\n      copyJobId: copyToBronze.id!\n    }\n  ]\n}\n\nresource dailyIngestion 'ItemJobScheduler' = {\n  workspaceId: workspace.id!\n  itemId: ingestionPipeline.id!\n  jobType: 'Execute'\n  manageSingleSchedule: true\n  enabled: enableIngestion\n  configuration: {\n    type: 'Daily'\n    startDateTime: scheduleStart\n    endDateTime: dateTimeAdd(scheduleStart, 'P1Y', 'yyyy-MM-ddTHH:mm:ssZ')\n    times: [\n      '02:00'\n    ]\n  }\n}\n\nresource warehouse 'Warehouse' = {\n  workspaceId: workspace.id!\n  displayName: '${workspaceName}-serving'\n  description: 'Serving layer for curated gold data'\n  configuration: {\n    collationType: 'Latin1_General_100_BIN2_UTF8'\n  }\n  dependsOn: [\n    gold\n  ]\n}\n\noutput workspaceId string? = workspace.id\noutput ingestionPipelineId string? = ingestionPipeline.id\noutput bronzeLakehouseId string? = bronze.id\noutput silverLakehouseId string? = silver.id\noutput goldLakehouseId string? = gold.id"
     },
     {
       "title": "Real-time analytics",
@@ -8836,7 +10010,7 @@
       "title": "Domains, folders and tags",
       "description": "Organises a workspace with folders, a domain, tags and role assignments.",
       "url": "https://github.com/anthony-c-martin/bicep-ext-fabric/blob/main/samples/governance/main.bicep",
-      "content": "targetScope = 'local'\n\n@secure()\n@description('Microsoft Entra access token for https://api.fabric.microsoft.com.')\nparam fabricToken string\n\n@description('Display name of the Fabric workspace.')\nparam workspaceName string\n\n@description('ID of an existing Fabric Domain to assign the workspace to. Domain creation is not supported by Microsoft.Fabric.Api 2.20.0, so the domain must already exist.')\nparam domainId string\n\n@description('Object ID of the Microsoft Entra user or group to grant workspace access to.')\nparam principalId string\n\nextension fabric with {\n  accessToken: fabricToken\n}\n\nresource workspace 'Workspace' = {\n  displayName: workspaceName\n  description: 'Workspace governance managed with Bicep'\n}\n\nresource reportsFolder 'Folder' = {\n  workspaceId: workspace.id!\n  displayName: 'Reports'\n}\n\nresource archiveFolder 'Folder' = {\n  workspaceId: workspace.id!\n  displayName: 'Archive'\n  parentFolderId: reportsFolder.id!\n}\n\nresource domain 'Domain' = {\n  id: domainId\n}\n\nresource domainAssignment 'DomainWorkspaceAssignment' = {\n  domainId: domain.id!\n  workspaceIds: [\n    workspace.id!\n  ]\n}\n\nresource governanceTag 'Tag' = {\n  displayName: '${workspaceName}-governed'\n  scope: {\n    type: 'Domain'\n    domainId: domain.id!\n  }\n}\n\n// This resource owns the Contributor role on the domain: any principal not listed here is unassigned.\nresource domainContributors 'DomainRoleAssignments' = {\n  domainId: domain.id!\n  role: 'Contributor'\n  principals: [\n    {\n      id: principalId\n      type: 'User'\n    }\n  ]\n}\n\n// Tags are applied by ID, so governed items reference the tag created above.\nresource governedNotebook 'Notebook' = {\n  workspaceId: workspace.id!\n  displayName: '${workspaceName}-governed-notebook'\n  description: 'Notebook tagged for governance reporting'\n  folderId: reportsFolder.id!\n  tags: [\n    governanceTag.id!\n  ]\n}\n\nresource workspaceAccess 'WorkspaceRoleAssignment' = {\n  workspaceId: workspace.id!\n  principal: {\n    id: principalId\n    type: 'User'\n  }\n  role: 'Member'\n}\n\nresource releasePipeline 'DeploymentPipeline' = {\n  displayName: '${workspaceName}-release'\n  description: 'Promotes items from development to production'\n  stages: [\n    {\n      displayName: 'Development'\n      description: 'Development stage'\n      isPublic: false\n      workspaceId: workspace.id!\n    }\n    {\n      displayName: 'Production'\n      description: 'Production stage'\n      isPublic: true\n    }\n  ]\n}\n\nresource pipelineAccess 'DeploymentPipelineRoleAssignment' = {\n  deploymentPipelineId: releasePipeline.id!\n  principal: {\n    id: principalId\n    type: 'User'\n  }\n  role: 'Admin'\n}\n\noutput workspaceId string? = workspace.id\noutput reportsFolderId string? = reportsFolder.id\noutput tagId string? = governanceTag.id\noutput governedNotebookId string? = governedNotebook.id\noutput releasePipelineId string? = releasePipeline.id"
+      "content": "targetScope = 'local'\n\n@secure()\n@description('Microsoft Entra access token for https://api.fabric.microsoft.com.')\nparam fabricToken string\n\n@description('Display name of the Fabric workspace.')\nparam workspaceName string\n\n@description('ID of an existing Fabric Domain to assign the workspace to. Domain creation is not supported by Microsoft.Fabric.Api 2.20.0, so the domain must already exist.')\nparam domainId string\n\n@description('Object ID of the Microsoft Entra user or group to grant workspace access to.')\nparam principalId string\n\nextension fabric with {\n  accessToken: fabricToken\n}\n\nresource workspace 'Workspace' = {\n  displayName: workspaceName\n  description: 'Workspace governance managed with Bicep'\n}\n\nresource reportsFolder 'Folder' = {\n  workspaceId: workspace.id!\n  displayName: 'Reports'\n}\n\nresource archiveFolder 'Folder' = {\n  workspaceId: workspace.id!\n  displayName: 'Archive'\n  parentFolderId: reportsFolder.id!\n}\n\nresource domain 'Domain' existing = {\n  id: domainId\n}\n\nresource domainAssignment 'DomainWorkspaceAssignment' = {\n  domainId: domain.id!\n  workspaceIds: [\n    workspace.id!\n  ]\n}\n\nresource governanceTag 'Tag' = {\n  displayName: '${workspaceName}-governed'\n  scope: {\n    type: 'Domain'\n    domainId: domain.id!\n  }\n}\n\n// This resource owns the Contributor role on the domain: any principal not listed here is unassigned.\nresource domainContributors 'DomainRoleAssignments' = {\n  domainId: domain.id!\n  role: 'Contributor'\n  principals: [\n    {\n      id: principalId\n      type: 'User'\n    }\n  ]\n}\n\n// Tags are applied by ID, so governed items reference the tag created above.\nresource governedNotebook 'Notebook' = {\n  workspaceId: workspace.id!\n  displayName: '${workspaceName}-governed-notebook'\n  description: 'Notebook tagged for governance reporting'\n  folderId: reportsFolder.id!\n  tags: [\n    governanceTag.id!\n  ]\n}\n\nresource workspaceAccess 'WorkspaceRoleAssignment' = {\n  workspaceId: workspace.id!\n  principal: {\n    id: principalId\n    type: 'User'\n  }\n  role: 'Member'\n}\n\nresource releasePipeline 'DeploymentPipeline' = {\n  displayName: '${workspaceName}-release'\n  description: 'Promotes items from development to production'\n  stages: [\n    {\n      displayName: 'Development'\n      description: 'Development stage'\n      isPublic: false\n      workspaceId: workspace.id!\n    }\n    {\n      displayName: 'Production'\n      description: 'Production stage'\n      isPublic: true\n    }\n  ]\n}\n\nresource pipelineAccess 'DeploymentPipelineRoleAssignment' = {\n  deploymentPipelineId: releasePipeline.id!\n  principal: {\n    id: principalId\n    type: 'User'\n  }\n  role: 'Admin'\n}\n\noutput workspaceId string? = workspace.id\noutput reportsFolderId string? = reportsFolder.id\noutput tagId string? = governanceTag.id\noutput governedNotebookId string? = governedNotebook.id\noutput releasePipelineId string? = releasePipeline.id"
     },
     {
       "title": "Git-connected workspace",
