@@ -1,12 +1,12 @@
 {
   "id": "grafana",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "artifact": "ghcr.io/anthony-c-martin/bicep-ext-grafana",
-  "digest": "sha256:317a171c3fec40fcf6d965eccef903f843eb78b2edee37f989c74767c7c71cad",
-  "extractedAt": "2026-09-12T13:07:06.193Z",
+  "digest": "sha256:901e16ad858cdf8ad3ab494b84e9b66c1e820e3819c604d43b50a7f335796a6e",
+  "extractedAt": "2026-12-20T08:45:46.673Z",
   "settings": {
     "name": "grafana",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "isSingleton": true,
     "isPreview": false,
     "isDeprecated": false,

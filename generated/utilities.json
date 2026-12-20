@@ -1,12 +1,12 @@
 {
   "id": "utilities",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "artifact": "ghcr.io/anthony-c-martin/bicep-ext-utilities",
-  "digest": "sha256:967ff30d8ebeaf0fe3047f548354c8a4e68a4fee2055013d4793fa900221509a",
-  "extractedAt": "2026-08-23T03:26:02.261Z",
+  "digest": "sha256:4f571c90e87de4786b112e5c51c1b2aa293b0615b2db279c7008cc6dd898538e",
+  "extractedAt": "2026-12-20T08:45:42.712Z",
   "settings": {
     "name": "utilities",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "isSingleton": true,
     "isPreview": false,
     "isDeprecated": false

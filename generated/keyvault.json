@@ -1,12 +1,12 @@
 {
   "id": "keyvault",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "artifact": "ghcr.io/anthony-c-martin/bicep-ext-keyvault",
-  "digest": "sha256:7e8937fdbe04d02329bf555ea00f1c3383ed4d1f31c00195bac3e1e7b7dfc6c1",
-  "extractedAt": "2026-08-23T03:25:22.824Z",
+  "digest": "sha256:ae196e7e305e1ebbeca28a9215cd775e08dba45cd2fc860b0b08df75f7ddc605",
+  "extractedAt": "2026-12-20T08:45:31.193Z",
   "settings": {
     "name": "keyvault",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "isSingleton": true,
     "isPreview": false,
     "isDeprecated": false,
