@@ -1,0 +1,2930 @@
+{
+  "id": "azureaisearch",
+  "version": "0.1.0",
+  "artifact": "ghcr.io/anthony-c-martin/bicep-ext-azureaisearch",
+  "digest": "sha256:1e8fd984445b5be53b0eb0980618af3d7703b61e370aebdc0d9a117074b1377c",
+  "extractedAt": "2026-12-20T14:24:35.822Z",
+  "settings": {
+    "name": "azureaisearch",
+    "version": "0.1.0",
+    "isSingleton": true,
+    "isPreview": false,
+    "isDeprecated": false,
+    "configurationType": {
+      "$ref": "types.json#/171"
+    }
+  },
+  "resources": {
+    "Alias": {
+      "$ref": "types.json#/3"
+    },
+    "DataSource": {
+      "$ref": "types.json#/23"
+    },
+    "Index": {
+      "$ref": "types.json#/121"
+    },
+    "Indexer": {
+      "$ref": "types.json#/66"
+    },
+    "Skillset": {
+      "$ref": "types.json#/168"
+    },
+    "SynonymMap": {
+      "$ref": "types.json#/170"
+    }
+  },
+  "resourceFunctions": {},
+  "typeFiles": {
+    "types.json": [
+      {
+        "$type": "StringType"
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/0"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "SearchAlias",
+        "properties": {
+          "indexes": {
+            "type": {
+              "$ref": "#/1"
+            },
+            "flags": 1,
+            "description": "The index the alias points to. Exactly one index is supported; change it to swap indexes without changing clients."
+          },
+          "eTag": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The ETag of the alias."
+          },
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 17,
+            "description": "The name of the alias. Queries can target an alias in place of an index name."
+          }
+        }
+      },
+      {
+        "$type": "ResourceType",
+        "name": "Alias",
+        "body": {
+          "$ref": "#/2"
+        },
+        "readableScopes": 31,
+        "writableScopes": 31
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "azureblob"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "adlsgen2"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "azuretable"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "azuresql"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "cosmosdb"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "mysql"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "onelake"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/4"
+          },
+          {
+            "$ref": "#/5"
+          },
+          {
+            "$ref": "#/6"
+          },
+          {
+            "$ref": "#/7"
+          },
+          {
+            "$ref": "#/8"
+          },
+          {
+            "$ref": "#/9"
+          },
+          {
+            "$ref": "#/10"
+          }
+        ]
+      },
+      {
+        "$type": "StringType",
+        "sensitive": true
+      },
+      {
+        "$type": "ObjectType",
+        "name": "DataSourceContainer",
+        "properties": {
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the container, table, collection or view."
+          },
+          "query": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "A query applied to the container, e.g. a blob virtual folder or a Cosmos DB query."
+          }
+        }
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "HighWaterMark"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "SqlIntegratedChangeTracking"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/14"
+          },
+          {
+            "$ref": "#/15"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "DataChangeDetectionPolicy",
+        "properties": {
+          "type": {
+            "type": {
+              "$ref": "#/16"
+            },
+            "flags": 1,
+            "description": "The change detection policy."
+          },
+          "highWaterMarkColumnName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The high water mark column, for the 'HighWaterMark' policy."
+          }
+        }
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "SoftDeleteColumn"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "NativeBlobSoftDelete"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/18"
+          },
+          {
+            "$ref": "#/19"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "DataDeletionDetectionPolicy",
+        "properties": {
+          "type": {
+            "type": {
+              "$ref": "#/20"
+            },
+            "flags": 1,
+            "description": "The deletion detection policy."
+          },
+          "softDeleteColumnName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The column marking deleted rows, for the 'SoftDeleteColumn' policy."
+          },
+          "softDeleteMarkerValue": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The value marking a row as deleted, for the 'SoftDeleteColumn' policy."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "DataSource",
+        "properties": {
+          "type": {
+            "type": {
+              "$ref": "#/11"
+            },
+            "flags": 1,
+            "description": "The type of the data source."
+          },
+          "connectionString": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 5,
+            "description": "The connection string. Use 'ResourceId=<resource id>;' to connect with the search service's managed identity rather than a key. Never returned by the service."
+          },
+          "container": {
+            "type": {
+              "$ref": "#/13"
+            },
+            "flags": 1,
+            "description": "The container, table, collection or view to index."
+          },
+          "description": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "A description of the data source."
+          },
+          "userAssignedIdentity": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The resource ID of a user-assigned managed identity to connect with. Omit to use the system-assigned identity, or a key in the connection string."
+          },
+          "dataChangeDetectionPolicy": {
+            "type": {
+              "$ref": "#/17"
+            },
+            "flags": 0,
+            "description": "How the indexer detects changed rows."
+          },
+          "dataDeletionDetectionPolicy": {
+            "type": {
+              "$ref": "#/21"
+            },
+            "flags": 0,
+            "description": "How the indexer detects deleted rows."
+          },
+          "eTag": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The ETag of the data source."
+          },
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 17,
+            "description": "The name of the data source connection."
+          }
+        }
+      },
+      {
+        "$type": "ResourceType",
+        "name": "DataSource",
+        "body": {
+          "$ref": "#/22"
+        },
+        "readableScopes": 31,
+        "writableScopes": 31
+      },
+      {
+        "$type": "NullType"
+      },
+      {
+        "$type": "BooleanType"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/24"
+          },
+          {
+            "$ref": "#/25"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "IndexingSchedule",
+        "properties": {
+          "interval": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The interval between runs, as an ISO 8601 duration between 'PT5M' and 'P1D'."
+          },
+          "startTime": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "When the schedule starts, as an ISO 8601 date and time."
+          }
+        }
+      },
+      {
+        "$type": "IntegerType"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/24"
+          },
+          {
+            "$ref": "#/28"
+          }
+        ]
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "default"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "text"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "delimitedText"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "json"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "jsonArray"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "jsonLines"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "markdown"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/30"
+          },
+          {
+            "$ref": "#/31"
+          },
+          {
+            "$ref": "#/32"
+          },
+          {
+            "$ref": "#/33"
+          },
+          {
+            "$ref": "#/34"
+          },
+          {
+            "$ref": "#/35"
+          },
+          {
+            "$ref": "#/36"
+          }
+        ]
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/24"
+          },
+          {
+            "$ref": "#/37"
+          }
+        ]
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "storageMetadata"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "allMetadata"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "contentAndMetadata"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/39"
+          },
+          {
+            "$ref": "#/40"
+          },
+          {
+            "$ref": "#/41"
+          }
+        ]
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/24"
+          },
+          {
+            "$ref": "#/42"
+          }
+        ]
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "none"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "generateNormalizedImages"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "generateNormalizedImagePerPage"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/44"
+          },
+          {
+            "$ref": "#/45"
+          },
+          {
+            "$ref": "#/46"
+          }
+        ]
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/24"
+          },
+          {
+            "$ref": "#/47"
+          }
+        ]
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "standard"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "private"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/49"
+          },
+          {
+            "$ref": "#/50"
+          }
+        ]
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/24"
+          },
+          {
+            "$ref": "#/51"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "IndexingConfiguration",
+        "properties": {
+          "parsingMode": {
+            "type": {
+              "$ref": "#/38"
+            },
+            "flags": 0,
+            "description": "How blob content is parsed."
+          },
+          "dataToExtract": {
+            "type": {
+              "$ref": "#/43"
+            },
+            "flags": 0,
+            "description": "What to extract from blobs."
+          },
+          "imageAction": {
+            "type": {
+              "$ref": "#/48"
+            },
+            "flags": 0,
+            "description": "How embedded images are processed."
+          },
+          "indexedFileNameExtensions": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "A comma-separated list of file extensions to index, e.g. '.pdf,.docx'."
+          },
+          "excludedFileNameExtensions": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "A comma-separated list of file extensions to skip, e.g. '.png,.jpg'."
+          },
+          "failOnUnsupportedContentType": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether to fail when a blob's content type isn't supported, rather than skip it."
+          },
+          "failOnUnprocessableDocument": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether to fail when a document can't be parsed, rather than skip it."
+          },
+          "indexStorageMetadataOnlyForOversizedDocuments": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether to index only the storage metadata of blobs that are too large to process."
+          },
+          "firstLineContainsHeaders": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the first line of each 'delimitedText' blob holds the column headers."
+          },
+          "delimitedTextDelimiter": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The delimiter for 'delimitedText' blobs."
+          },
+          "delimitedTextHeaders": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "A comma-separated list of column headers for 'delimitedText' blobs."
+          },
+          "documentRoot": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "A JSON path to the documents within 'jsonArray' blobs."
+          },
+          "allowSkillsetToReadFileData": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether skills can read the original file data through '/document/file_data'."
+          },
+          "queryTimeout": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The timeout for SQL queries, as a 'hh:mm:ss' string."
+          },
+          "executionEnvironment": {
+            "type": {
+              "$ref": "#/52"
+            },
+            "flags": 0,
+            "description": "Where the indexer runs. Use 'private' to reach private endpoints."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "IndexingParameters",
+        "properties": {
+          "batchSize": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "The number of items read and indexed in each batch."
+          },
+          "maxFailedItems": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "The number of items that can fail before the run fails, or -1 for no limit."
+          },
+          "maxFailedItemsPerBatch": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "The number of items in a batch that can fail before the run fails, or -1 for no limit."
+          },
+          "configuration": {
+            "type": {
+              "$ref": "#/53"
+            },
+            "flags": 0,
+            "description": "Data source specific configuration."
+          }
+        }
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "base64Encode"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "base64Decode"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "extractTokenAtPosition"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "jsonArrayToStringCollection"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "urlEncode"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "urlDecode"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/55"
+          },
+          {
+            "$ref": "#/56"
+          },
+          {
+            "$ref": "#/57"
+          },
+          {
+            "$ref": "#/58"
+          },
+          {
+            "$ref": "#/59"
+          },
+          {
+            "$ref": "#/60"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "FieldMappingFunction",
+        "properties": {
+          "name": {
+            "type": {
+              "$ref": "#/61"
+            },
+            "flags": 1,
+            "description": "The mapping function."
+          },
+          "useHttpServerUtilityUrlTokenEncode": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "For 'base64Encode': whether to use URL-safe encoding."
+          },
+          "useHttpServerUtilityUrlTokenDecode": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "For 'base64Decode': whether to use URL-safe decoding."
+          },
+          "delimiter": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "For 'extractTokenAtPosition': the token delimiter."
+          },
+          "position": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "For 'extractTokenAtPosition': the zero-based token position."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "FieldMapping",
+        "properties": {
+          "sourceFieldName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the source field, or the path of a skillset output."
+          },
+          "targetFieldName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The name of the index field. Defaults to the source field name."
+          },
+          "mappingFunction": {
+            "type": {
+              "$ref": "#/62"
+            },
+            "flags": 0,
+            "description": "A function applied to the value before it is indexed."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/63"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "Indexer",
+        "properties": {
+          "dataSourceName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the data source to read from."
+          },
+          "targetIndexName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the index to write to."
+          },
+          "skillsetName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The name of the skillset to enrich documents with."
+          },
+          "description": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "A description of the indexer."
+          },
+          "disabled": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the indexer is disabled. The service runs a new, enabled indexer immediately after it is created."
+          },
+          "schedule": {
+            "type": {
+              "$ref": "#/27"
+            },
+            "flags": 0,
+            "description": "The schedule the indexer runs on. Omit to only run on demand."
+          },
+          "parameters": {
+            "type": {
+              "$ref": "#/54"
+            },
+            "flags": 0,
+            "description": "Execution parameters."
+          },
+          "fieldMappings": {
+            "type": {
+              "$ref": "#/64"
+            },
+            "flags": 0,
+            "description": "Mappings from data source fields to index fields."
+          },
+          "outputFieldMappings": {
+            "type": {
+              "$ref": "#/64"
+            },
+            "flags": 0,
+            "description": "Mappings from skillset outputs to index fields."
+          },
+          "eTag": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The ETag of the indexer."
+          },
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 17,
+            "description": "The name of the indexer."
+          }
+        }
+      },
+      {
+        "$type": "ResourceType",
+        "name": "Indexer",
+        "body": {
+          "$ref": "#/65"
+        },
+        "readableScopes": 31,
+        "writableScopes": 31
+      },
+      {
+        "$type": "ObjectType",
+        "name": "IndexLeafField",
+        "properties": {
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the field."
+          },
+          "type": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The EDM data type of the field, e.g. 'Edm.String', 'Edm.Int32', 'Edm.Boolean', 'Edm.DateTimeOffset', 'Edm.GeographyPoint', 'Edm.ComplexType', 'Collection(Edm.String)', 'Collection(Edm.Single)' or 'Collection(Edm.ComplexType)'."
+          },
+          "key": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field uniquely identifies documents. Exactly one top-level 'Edm.String' field must be the key."
+          },
+          "searchable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field is full-text searchable. Vector fields must be searchable."
+          },
+          "filterable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field can be referenced in filters."
+          },
+          "sortable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field can be used to sort results."
+          },
+          "facetable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field can be used in facet queries."
+          },
+          "retrievable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field is returned in search results. Can be changed on an existing field."
+          },
+          "stored": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field is persisted so it can be retrieved. Set to false on vector fields to reduce storage."
+          },
+          "analyzer": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The analyzer used at both indexing and query time, e.g. 'en.microsoft'."
+          },
+          "searchAnalyzer": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The analyzer used at query time. Can be changed on an existing field."
+          },
+          "indexAnalyzer": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The analyzer used at indexing time."
+          },
+          "normalizer": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The normalizer used for filtering, sorting and faceting."
+          },
+          "synonymMaps": {
+            "type": {
+              "$ref": "#/1"
+            },
+            "flags": 0,
+            "description": "The names of synonym maps applied to this field. Can be changed on an existing field."
+          },
+          "dimensions": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "The dimensionality of a vector field."
+          },
+          "vectorSearchProfile": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The name of the vector search profile used by a vector field."
+          },
+          "vectorEncoding": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The encoding format of a vector field, e.g. 'packedBit'."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/67"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "IndexSubField",
+        "properties": {
+          "fields": {
+            "type": {
+              "$ref": "#/68"
+            },
+            "flags": 0,
+            "description": "The sub-fields of an 'Edm.ComplexType' or 'Collection(Edm.ComplexType)' field."
+          },
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the field."
+          },
+          "type": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The EDM data type of the field, e.g. 'Edm.String', 'Edm.Int32', 'Edm.Boolean', 'Edm.DateTimeOffset', 'Edm.GeographyPoint', 'Edm.ComplexType', 'Collection(Edm.String)', 'Collection(Edm.Single)' or 'Collection(Edm.ComplexType)'."
+          },
+          "key": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field uniquely identifies documents. Exactly one top-level 'Edm.String' field must be the key."
+          },
+          "searchable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field is full-text searchable. Vector fields must be searchable."
+          },
+          "filterable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field can be referenced in filters."
+          },
+          "sortable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field can be used to sort results."
+          },
+          "facetable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field can be used in facet queries."
+          },
+          "retrievable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field is returned in search results. Can be changed on an existing field."
+          },
+          "stored": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field is persisted so it can be retrieved. Set to false on vector fields to reduce storage."
+          },
+          "analyzer": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The analyzer used at both indexing and query time, e.g. 'en.microsoft'."
+          },
+          "searchAnalyzer": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The analyzer used at query time. Can be changed on an existing field."
+          },
+          "indexAnalyzer": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The analyzer used at indexing time."
+          },
+          "normalizer": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The normalizer used for filtering, sorting and faceting."
+          },
+          "synonymMaps": {
+            "type": {
+              "$ref": "#/1"
+            },
+            "flags": 0,
+            "description": "The names of synonym maps applied to this field. Can be changed on an existing field."
+          },
+          "dimensions": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "The dimensionality of a vector field."
+          },
+          "vectorSearchProfile": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The name of the vector search profile used by a vector field."
+          },
+          "vectorEncoding": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The encoding format of a vector field, e.g. 'packedBit'."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/69"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "IndexField",
+        "properties": {
+          "fields": {
+            "type": {
+              "$ref": "#/70"
+            },
+            "flags": 0,
+            "description": "The sub-fields of an 'Edm.ComplexType' or 'Collection(Edm.ComplexType)' field."
+          },
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the field."
+          },
+          "type": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The EDM data type of the field, e.g. 'Edm.String', 'Edm.Int32', 'Edm.Boolean', 'Edm.DateTimeOffset', 'Edm.GeographyPoint', 'Edm.ComplexType', 'Collection(Edm.String)', 'Collection(Edm.Single)' or 'Collection(Edm.ComplexType)'."
+          },
+          "key": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field uniquely identifies documents. Exactly one top-level 'Edm.String' field must be the key."
+          },
+          "searchable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field is full-text searchable. Vector fields must be searchable."
+          },
+          "filterable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field can be referenced in filters."
+          },
+          "sortable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field can be used to sort results."
+          },
+          "facetable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field can be used in facet queries."
+          },
+          "retrievable": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field is returned in search results. Can be changed on an existing field."
+          },
+          "stored": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether the field is persisted so it can be retrieved. Set to false on vector fields to reduce storage."
+          },
+          "analyzer": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The analyzer used at both indexing and query time, e.g. 'en.microsoft'."
+          },
+          "searchAnalyzer": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The analyzer used at query time. Can be changed on an existing field."
+          },
+          "indexAnalyzer": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The analyzer used at indexing time."
+          },
+          "normalizer": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The normalizer used for filtering, sorting and faceting."
+          },
+          "synonymMaps": {
+            "type": {
+              "$ref": "#/1"
+            },
+            "flags": 0,
+            "description": "The names of synonym maps applied to this field. Can be changed on an existing field."
+          },
+          "dimensions": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "The dimensionality of a vector field."
+          },
+          "vectorSearchProfile": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The name of the vector search profile used by a vector field."
+          },
+          "vectorEncoding": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The encoding format of a vector field, e.g. 'packedBit'."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/71"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "IndexSuggester",
+        "properties": {
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the suggester."
+          },
+          "sourceFields": {
+            "type": {
+              "$ref": "#/1"
+            },
+            "flags": 1,
+            "description": "The fields the suggester applies to."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/73"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "IndexCorsOptions",
+        "properties": {
+          "allowedOrigins": {
+            "type": {
+              "$ref": "#/1"
+            },
+            "flags": 1,
+            "description": "The origins allowed to call the index, or '*' for all origins."
+          },
+          "maxAgeInSeconds": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "How long browsers should cache CORS preflight responses, in seconds."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "SemanticField",
+        "properties": {
+          "fieldName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the field."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/76"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "SemanticPrioritizedFields",
+        "properties": {
+          "titleField": {
+            "type": {
+              "$ref": "#/76"
+            },
+            "flags": 0,
+            "description": "The field holding the document title."
+          },
+          "prioritizedContentFields": {
+            "type": {
+              "$ref": "#/77"
+            },
+            "flags": 0,
+            "description": "The fields holding the document content, in priority order."
+          },
+          "prioritizedKeywordsFields": {
+            "type": {
+              "$ref": "#/77"
+            },
+            "flags": 0,
+            "description": "The fields holding document keywords, in priority order."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "SemanticConfiguration",
+        "properties": {
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the semantic configuration."
+          },
+          "prioritizedFields": {
+            "type": {
+              "$ref": "#/78"
+            },
+            "flags": 1,
+            "description": "The fields used for semantic ranking, captions and answers."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/79"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "SemanticSettings",
+        "properties": {
+          "defaultConfiguration": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The semantic configuration used by default when a query doesn't name one."
+          },
+          "configurations": {
+            "type": {
+              "$ref": "#/80"
+            },
+            "flags": 0,
+            "description": "The semantic configurations of the index."
+          }
+        }
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "hnsw"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "exhaustiveKnn"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/82"
+          },
+          {
+            "$ref": "#/83"
+          }
+        ]
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "cosine"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "euclidean"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "dotProduct"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "hamming"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/85"
+          },
+          {
+            "$ref": "#/86"
+          },
+          {
+            "$ref": "#/87"
+          },
+          {
+            "$ref": "#/88"
+          }
+        ]
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/24"
+          },
+          {
+            "$ref": "#/89"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "HnswParameters",
+        "properties": {
+          "m": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "The number of bi-directional links created for each new element during construction (4-10)."
+          },
+          "efConstruction": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "The size of the dynamic candidate list used during indexing (100-1000)."
+          },
+          "efSearch": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "The size of the dynamic candidate list used during search (100-1000)."
+          },
+          "metric": {
+            "type": {
+              "$ref": "#/90"
+            },
+            "flags": 0,
+            "description": "The similarity metric."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "ExhaustiveKnnParameters",
+        "properties": {
+          "metric": {
+            "type": {
+              "$ref": "#/90"
+            },
+            "flags": 0,
+            "description": "The similarity metric."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "VectorSearchAlgorithm",
+        "properties": {
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the algorithm configuration."
+          },
+          "kind": {
+            "type": {
+              "$ref": "#/84"
+            },
+            "flags": 1,
+            "description": "The algorithm."
+          },
+          "hnswParameters": {
+            "type": {
+              "$ref": "#/91"
+            },
+            "flags": 0,
+            "description": "Parameters for the 'hnsw' algorithm."
+          },
+          "exhaustiveKnnParameters": {
+            "type": {
+              "$ref": "#/92"
+            },
+            "flags": 0,
+            "description": "Parameters for the 'exhaustiveKnn' algorithm."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/93"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "VectorSearchProfile",
+        "properties": {
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the profile."
+          },
+          "algorithm": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the algorithm configuration to use."
+          },
+          "vectorizer": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The name of the vectorizer to use."
+          },
+          "compression": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The name of the compression to use."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/95"
+        }
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "azureOpenAI"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "customWebApi"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/97"
+          },
+          {
+            "$ref": "#/98"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "AzureOpenAIVectorizerParameters",
+        "properties": {
+          "resourceUri": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The Azure OpenAI resource URI, e.g. 'https://my-openai.openai.azure.com'."
+          },
+          "deploymentId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The embedding model deployment name."
+          },
+          "modelName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The embedding model name, e.g. 'text-embedding-3-small'."
+          },
+          "apiKey": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 4,
+            "description": "An Azure OpenAI API key. Omit to use the search service's managed identity."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "Dictionary<string, String>",
+        "properties": {},
+        "additionalProperties": {
+          "$ref": "#/0"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "CustomWebApiVectorizerParameters",
+        "properties": {
+          "uri": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The URI of the Web API."
+          },
+          "httpHeaders": {
+            "type": {
+              "$ref": "#/101"
+            },
+            "flags": 0,
+            "description": "Headers sent with each request. Don't put secrets here; they are returned when the index is read."
+          },
+          "httpMethod": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The HTTP method, e.g. 'POST'."
+          },
+          "timeout": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The request timeout, as an ISO 8601 duration, e.g. 'PT30S'."
+          },
+          "authResourceId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The application ID or resource ID to request a managed identity token for."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "VectorSearchVectorizer",
+        "properties": {
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the vectorizer."
+          },
+          "kind": {
+            "type": {
+              "$ref": "#/99"
+            },
+            "flags": 1,
+            "description": "The kind of vectorizer."
+          },
+          "azureOpenAIParameters": {
+            "type": {
+              "$ref": "#/100"
+            },
+            "flags": 0,
+            "description": "Parameters for the 'azureOpenAI' vectorizer."
+          },
+          "customWebApiParameters": {
+            "type": {
+              "$ref": "#/102"
+            },
+            "flags": 0,
+            "description": "Parameters for the 'customWebApi' vectorizer."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/103"
+        }
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "scalarQuantization"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "binaryQuantization"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/105"
+          },
+          {
+            "$ref": "#/106"
+          }
+        ]
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "preserveOriginals"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "discardOriginals"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/108"
+          },
+          {
+            "$ref": "#/109"
+          }
+        ]
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/24"
+          },
+          {
+            "$ref": "#/110"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "VectorSearchRescoringOptions",
+        "properties": {
+          "enableRescoring": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether to rescore results with the original vectors."
+          },
+          "rescoreStorageMethod": {
+            "type": {
+              "$ref": "#/111"
+            },
+            "flags": 0,
+            "description": "Whether to keep the original vectors after compression."
+          }
+        }
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "int8"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/113"
+          }
+        ]
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/24"
+          },
+          {
+            "$ref": "#/114"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "ScalarQuantizationParameters",
+        "properties": {
+          "quantizedDataType": {
+            "type": {
+              "$ref": "#/115"
+            },
+            "flags": 0,
+            "description": "The quantized data type."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "VectorSearchCompression",
+        "properties": {
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the compression."
+          },
+          "kind": {
+            "type": {
+              "$ref": "#/107"
+            },
+            "flags": 1,
+            "description": "The kind of compression."
+          },
+          "truncationDimension": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "The number of dimensions to truncate vectors to (Matryoshka representation learning)."
+          },
+          "rescoringOptions": {
+            "type": {
+              "$ref": "#/112"
+            },
+            "flags": 0,
+            "description": "Options for rescoring with the original, uncompressed vectors."
+          },
+          "scalarQuantizationParameters": {
+            "type": {
+              "$ref": "#/116"
+            },
+            "flags": 0,
+            "description": "Parameters for the 'scalarQuantization' compression."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/117"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "VectorSearchSettings",
+        "properties": {
+          "algorithms": {
+            "type": {
+              "$ref": "#/94"
+            },
+            "flags": 0,
+            "description": "The algorithms used to index and query vectors."
+          },
+          "profiles": {
+            "type": {
+              "$ref": "#/96"
+            },
+            "flags": 0,
+            "description": "Profiles combining an algorithm with an optional vectorizer and compression. Vector fields reference a profile by name."
+          },
+          "vectorizers": {
+            "type": {
+              "$ref": "#/104"
+            },
+            "flags": 0,
+            "description": "Vectorizers that embed text queries at query time."
+          },
+          "compressions": {
+            "type": {
+              "$ref": "#/118"
+            },
+            "flags": 0,
+            "description": "Compressions that reduce the size of vector indexes."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "SearchIndex",
+        "properties": {
+          "fields": {
+            "type": {
+              "$ref": "#/72"
+            },
+            "flags": 1,
+            "description": "The fields of the index. Existing fields can't be removed, and most of their attributes can't be changed: create a new index and repoint an Alias at it instead."
+          },
+          "description": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "A description of the index."
+          },
+          "suggesters": {
+            "type": {
+              "$ref": "#/74"
+            },
+            "flags": 0,
+            "description": "Suggesters used for autocomplete and suggestions."
+          },
+          "corsOptions": {
+            "type": {
+              "$ref": "#/75"
+            },
+            "flags": 0,
+            "description": "Cross-origin resource sharing (CORS) options for the index."
+          },
+          "semantic": {
+            "type": {
+              "$ref": "#/81"
+            },
+            "flags": 0,
+            "description": "Semantic ranker configuration."
+          },
+          "vectorSearch": {
+            "type": {
+              "$ref": "#/119"
+            },
+            "flags": 0,
+            "description": "Vector search configuration: algorithms, profiles, vectorizers and compressions."
+          },
+          "eTag": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The ETag of the index."
+          },
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 17,
+            "description": "The name of the index."
+          }
+        }
+      },
+      {
+        "$type": "ResourceType",
+        "name": "Index",
+        "body": {
+          "$ref": "#/120"
+        },
+        "readableScopes": 31,
+        "writableScopes": 31
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "AzureOpenAIEmbeddingSkill"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "DocumentExtractionSkill"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "DocumentIntelligenceLayoutSkill"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "EntityRecognitionSkill"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "ImageAnalysisSkill"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "KeyPhraseExtractionSkill"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "LanguageDetectionSkill"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "MergeSkill"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "OcrSkill"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "ShaperSkill"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "SplitSkill"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "TranslationSkill"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "WebApiSkill"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/122"
+          },
+          {
+            "$ref": "#/123"
+          },
+          {
+            "$ref": "#/124"
+          },
+          {
+            "$ref": "#/125"
+          },
+          {
+            "$ref": "#/126"
+          },
+          {
+            "$ref": "#/127"
+          },
+          {
+            "$ref": "#/128"
+          },
+          {
+            "$ref": "#/129"
+          },
+          {
+            "$ref": "#/130"
+          },
+          {
+            "$ref": "#/131"
+          },
+          {
+            "$ref": "#/132"
+          },
+          {
+            "$ref": "#/133"
+          },
+          {
+            "$ref": "#/134"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "SkillNestedInput",
+        "properties": {
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the input."
+          },
+          "source": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The source of the input, e.g. '/document/content'."
+          },
+          "sourceContext": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The source context."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/136"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "SkillInput",
+        "properties": {
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the input."
+          },
+          "source": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The source of the input, e.g. '/document/content'."
+          },
+          "sourceContext": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The source context, for inputs built from nested 'inputs'."
+          },
+          "inputs": {
+            "type": {
+              "$ref": "#/137"
+            },
+            "flags": 0,
+            "description": "Nested inputs, used to build complex types with the Shaper skill."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/138"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "SkillOutput",
+        "properties": {
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the output."
+          },
+          "targetName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The name the output is stored as in the enrichment tree."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/140"
+        }
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "pages"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "sentences"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/142"
+          },
+          {
+            "$ref": "#/143"
+          }
+        ]
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/24"
+          },
+          {
+            "$ref": "#/144"
+          }
+        ]
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "characters"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "azureOpenAITokens"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/146"
+          },
+          {
+            "$ref": "#/147"
+          }
+        ]
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/24"
+          },
+          {
+            "$ref": "#/148"
+          }
+        ]
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "space"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "carriageReturn"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "lineFeed"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "carriageReturnLineFeed"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/150"
+          },
+          {
+            "$ref": "#/151"
+          },
+          {
+            "$ref": "#/152"
+          },
+          {
+            "$ref": "#/153"
+          }
+        ]
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/24"
+          },
+          {
+            "$ref": "#/154"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "Skill",
+        "properties": {
+          "type": {
+            "type": {
+              "$ref": "#/135"
+            },
+            "flags": 1,
+            "description": "The skill type."
+          },
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The name of the skill, unique within the skillset."
+          },
+          "description": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "A description of the skill."
+          },
+          "context": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The level at which the skill runs, e.g. '/document' or '/document/pages/*'."
+          },
+          "inputs": {
+            "type": {
+              "$ref": "#/139"
+            },
+            "flags": 1,
+            "description": "The inputs of the skill."
+          },
+          "outputs": {
+            "type": {
+              "$ref": "#/141"
+            },
+            "flags": 1,
+            "description": "The outputs of the skill."
+          },
+          "defaultLanguageCode": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Split, Ocr, KeyPhraseExtraction, EntityRecognition, ImageAnalysis: the default language code, e.g. 'en'."
+          },
+          "textSplitMode": {
+            "type": {
+              "$ref": "#/145"
+            },
+            "flags": 0,
+            "description": "Split: whether to split into pages or sentences."
+          },
+          "maximumPageLength": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "Split: the maximum length of each page, in 'unit's."
+          },
+          "pageOverlapLength": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "Split: the overlap between consecutive pages, in 'unit's."
+          },
+          "maximumPagesToTake": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "Split: the maximum number of pages to produce."
+          },
+          "unit": {
+            "type": {
+              "$ref": "#/149"
+            },
+            "flags": 0,
+            "description": "Split: the unit page lengths are measured in."
+          },
+          "resourceUri": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "AzureOpenAIEmbedding: the Azure OpenAI resource URI."
+          },
+          "deploymentId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "AzureOpenAIEmbedding: the embedding model deployment name."
+          },
+          "modelName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "AzureOpenAIEmbedding: the embedding model name, e.g. 'text-embedding-3-small'."
+          },
+          "dimensions": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "AzureOpenAIEmbedding: the number of dimensions to produce."
+          },
+          "apiKey": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 4,
+            "description": "AzureOpenAIEmbedding: an Azure OpenAI API key. Omit to use the search service's managed identity."
+          },
+          "detectOrientation": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Ocr: whether to detect text orientation."
+          },
+          "lineEnding": {
+            "type": {
+              "$ref": "#/155"
+            },
+            "flags": 0,
+            "description": "Ocr: the line separator."
+          },
+          "insertPreTag": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Merge: the tag inserted before merged text."
+          },
+          "insertPostTag": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Merge: the tag inserted after merged text."
+          },
+          "defaultCountryHint": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "LanguageDetection: the default country hint, e.g. 'us'."
+          },
+          "modelVersion": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "LanguageDetection, KeyPhraseExtraction, EntityRecognition: the model version."
+          },
+          "maxKeyPhraseCount": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "KeyPhraseExtraction: the maximum number of key phrases to return."
+          },
+          "categories": {
+            "type": {
+              "$ref": "#/1"
+            },
+            "flags": 0,
+            "description": "EntityRecognition: the entity categories to extract, e.g. 'Person', 'Location'."
+          },
+          "defaultToLanguageCode": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Translation: the language to translate to, e.g. 'en'."
+          },
+          "defaultFromLanguageCode": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Translation: the language to translate from."
+          },
+          "suggestedFrom": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "Translation: the language to assume when detection fails."
+          },
+          "visualFeatures": {
+            "type": {
+              "$ref": "#/1"
+            },
+            "flags": 0,
+            "description": "ImageAnalysis: the visual features to extract, e.g. 'tags', 'description'."
+          },
+          "details": {
+            "type": {
+              "$ref": "#/1"
+            },
+            "flags": 0,
+            "description": "ImageAnalysis: domain-specific details to extract, e.g. 'landmarks'."
+          },
+          "parsingMode": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "DocumentExtraction: the parsing mode, e.g. 'default', 'text' or 'json'."
+          },
+          "dataToExtract": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "DocumentExtraction: what to extract, e.g. 'contentAndMetadata'."
+          },
+          "outputMode": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "DocumentIntelligenceLayout: the output mode, e.g. 'oneToMany'."
+          },
+          "outputFormat": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "DocumentIntelligenceLayout: the output format, 'markdown' or 'text'."
+          },
+          "markdownHeaderDepth": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "DocumentIntelligenceLayout: the deepest markdown header to emit, 'h1' to 'h6'."
+          },
+          "extractionOptions": {
+            "type": {
+              "$ref": "#/1"
+            },
+            "flags": 0,
+            "description": "DocumentIntelligenceLayout: extra content to extract, e.g. 'images', 'locationMetadata'."
+          },
+          "uri": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "WebApi: the URI of the Web API."
+          },
+          "httpHeaders": {
+            "type": {
+              "$ref": "#/101"
+            },
+            "flags": 0,
+            "description": "WebApi: headers sent with each request. Don't put secrets here; they are returned when the skillset is read."
+          },
+          "httpMethod": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "WebApi: the HTTP method, e.g. 'POST'."
+          },
+          "timeout": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "WebApi: the request timeout, as an ISO 8601 duration, e.g. 'PT30S'."
+          },
+          "batchSize": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "WebApi: the number of records per request."
+          },
+          "degreeOfParallelism": {
+            "type": {
+              "$ref": "#/29"
+            },
+            "flags": 0,
+            "description": "WebApi: the number of concurrent requests."
+          },
+          "authResourceId": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "WebApi: the application ID or resource ID to request a managed identity token for."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/156"
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "SkillsetAIServices",
+        "properties": {
+          "subdomainUrl": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The Azure AI services endpoint, e.g. 'https://my-ai.cognitiveservices.azure.com'."
+          },
+          "key": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 4,
+            "description": "An Azure AI services key. Omit to use the search service's managed identity."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "IndexProjectionSelector",
+        "properties": {
+          "targetIndexName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The name of the index to project into."
+          },
+          "parentKeyFieldName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The target index field that holds the parent document key."
+          },
+          "sourceContext": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 1,
+            "description": "The context each projected document is created from, e.g. '/document/pages/*'."
+          },
+          "mappings": {
+            "type": {
+              "$ref": "#/139"
+            },
+            "flags": 1,
+            "description": "Mappings from enriched content to target index fields."
+          }
+        }
+      },
+      {
+        "$type": "ArrayType",
+        "itemType": {
+          "$ref": "#/159"
+        }
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "skipIndexingParentDocuments"
+      },
+      {
+        "$type": "StringLiteralType",
+        "value": "includeIndexingParentDocuments"
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/161"
+          },
+          {
+            "$ref": "#/162"
+          }
+        ]
+      },
+      {
+        "$type": "UnionType",
+        "elements": [
+          {
+            "$ref": "#/24"
+          },
+          {
+            "$ref": "#/163"
+          }
+        ]
+      },
+      {
+        "$type": "ObjectType",
+        "name": "IndexProjectionParameters",
+        "properties": {
+          "projectionMode": {
+            "type": {
+              "$ref": "#/164"
+            },
+            "flags": 0,
+            "description": "Whether parent documents are also written to the indexer's target index."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "IndexProjections",
+        "properties": {
+          "selectors": {
+            "type": {
+              "$ref": "#/160"
+            },
+            "flags": 1,
+            "description": "The secondary indexes to project into."
+          },
+          "parameters": {
+            "type": {
+              "$ref": "#/165"
+            },
+            "flags": 0,
+            "description": "Projection parameters."
+          }
+        }
+      },
+      {
+        "$type": "ObjectType",
+        "name": "Skillset",
+        "properties": {
+          "skills": {
+            "type": {
+              "$ref": "#/157"
+            },
+            "flags": 1,
+            "description": "The skills that enrich each document."
+          },
+          "description": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "A description of the skillset."
+          },
+          "aiServices": {
+            "type": {
+              "$ref": "#/158"
+            },
+            "flags": 0,
+            "description": "The Azure AI services resource billed for skills that need one."
+          },
+          "indexProjections": {
+            "type": {
+              "$ref": "#/166"
+            },
+            "flags": 0,
+            "description": "Projections of enriched content into secondary indexes, e.g. one document per chunk."
+          },
+          "eTag": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The ETag of the skillset."
+          },
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 17,
+            "description": "The name of the skillset."
+          }
+        }
+      },
+      {
+        "$type": "ResourceType",
+        "name": "Skillset",
+        "body": {
+          "$ref": "#/167"
+        },
+        "readableScopes": 31,
+        "writableScopes": 31
+      },
+      {
+        "$type": "ObjectType",
+        "name": "SynonymMap",
+        "properties": {
+          "synonyms": {
+            "type": {
+              "$ref": "#/1"
+            },
+            "flags": 1,
+            "description": "Synonym rules in Apache Solr format, one rule per entry, e.g. 'USA, United States' or 'Washington, Wash. => WA'."
+          },
+          "eTag": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 2,
+            "description": "The ETag of the synonym map."
+          },
+          "name": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 17,
+            "description": "The name of the synonym map."
+          }
+        }
+      },
+      {
+        "$type": "ResourceType",
+        "name": "SynonymMap",
+        "body": {
+          "$ref": "#/169"
+        },
+        "readableScopes": 31,
+        "writableScopes": 31
+      },
+      {
+        "$type": "ObjectType",
+        "name": "Configuration",
+        "properties": {
+          "serviceName": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The name of the search service. The endpoint is derived as 'https://<serviceName>.<endpointSuffix>'. Specify either this or 'endpoint'."
+          },
+          "endpointSuffix": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The search service endpoint suffix. Defaults to 'search.windows.net'."
+          },
+          "endpoint": {
+            "type": {
+              "$ref": "#/0"
+            },
+            "flags": 0,
+            "description": "The full search service endpoint, e.g. 'https://my-search.search.windows.net'. Specify either this or 'serviceName'."
+          },
+          "apiKey": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "A search service admin API key. Prefer Microsoft Entra authentication where the service allows it."
+          },
+          "accessToken": {
+            "type": {
+              "$ref": "#/12"
+            },
+            "flags": 0,
+            "description": "A Microsoft Entra access token for 'https://search.azure.com'."
+          },
+          "useDefaultAzureCredential": {
+            "type": {
+              "$ref": "#/26"
+            },
+            "flags": 0,
+            "description": "Whether to authenticate with DefaultAzureCredential (environment, workload identity, managed identity, Azure CLI, ...). Defaults to true when no other credential is supplied."
+          }
+        }
+      }
+    ]
+  },
+  "samples": [
+    {
+      "title": "Index, synonym map and alias",
+      "description": "A versioned index with complex fields, synonyms and semantic ranking, behind an alias.",
+      "url": "https://github.com/anthony-c-martin/bicep-ext-azureaisearch/blob/main/samples/basic/main.bicep",
+      "content": "targetScope = 'local'\n\n@description('Name of the Azure AI Search service to manage.')\nparam searchServiceName string\n\n@description('Version suffix for the index. Bump it to roll out an incompatible schema change behind the alias.')\nparam indexVersion string = 'v1'\n\nextension azureaisearch with {\n  serviceName: searchServiceName\n}\n\nresource synonyms 'SynonymMap' = {\n  name: 'hotel-synonyms'\n  synonyms: [\n    'hotel, motel, inn'\n    'wifi, wi-fi, internet'\n  ]\n}\n\nresource index 'Index' = {\n  name: 'hotels-${indexVersion}'\n  fields: [\n    {\n      name: 'id'\n      type: 'Edm.String'\n      key: true\n      filterable: true\n    }\n    {\n      name: 'name'\n      type: 'Edm.String'\n      searchable: true\n      sortable: true\n      analyzer: 'en.microsoft'\n    }\n    {\n      name: 'description'\n      type: 'Edm.String'\n      searchable: true\n      analyzer: 'en.microsoft'\n      synonymMaps: [\n        synonyms.name\n      ]\n    }\n    {\n      name: 'tags'\n      type: 'Collection(Edm.String)'\n      searchable: true\n      filterable: true\n      facetable: true\n    }\n    {\n      name: 'rating'\n      type: 'Edm.Double'\n      filterable: true\n      sortable: true\n      facetable: true\n    }\n    {\n      name: 'address'\n      type: 'Edm.ComplexType'\n      fields: [\n        {\n          name: 'city'\n          type: 'Edm.String'\n          searchable: true\n          filterable: true\n          facetable: true\n        }\n        {\n          name: 'country'\n          type: 'Edm.String'\n          filterable: true\n          facetable: true\n        }\n      ]\n    }\n  ]\n  suggesters: [\n    {\n      name: 'name-suggester'\n      sourceFields: [\n        'name'\n      ]\n    }\n  ]\n  semantic: {\n    defaultConfiguration: 'default'\n    configurations: [\n      {\n        name: 'default'\n        prioritizedFields: {\n          titleField: {\n            fieldName: 'name'\n          }\n          prioritizedContentFields: [\n            {\n              fieldName: 'description'\n            }\n          ]\n        }\n      }\n    ]\n  }\n}\n\nresource alias 'Alias' = {\n  name: 'hotels'\n  indexes: [\n    index.name\n  ]\n}\n\noutput indexName string = index.name\noutput aliasName string = alias.name"
+    },
+    {
+      "title": "RAG ingestion pipeline",
+      "description": "A blob data source, vector index, chunking and embedding skillset, and scheduled indexer.",
+      "url": "https://github.com/anthony-c-martin/bicep-ext-azureaisearch/blob/main/samples/rag-pipeline/main.bicep",
+      "content": "targetScope = 'local'\n\n@description('Name of the Azure AI Search service to manage.')\nparam searchServiceName string\n\n@description('Resource ID of the storage account holding the source documents. The search service identity needs Storage Blob Data Reader on it.')\nparam storageAccountResourceId string\n\n@description('Blob container holding the source documents.')\nparam containerName string = 'documents'\n\n@description('Endpoint of the Azure OpenAI resource used for embeddings, e.g. https://my-aoai.openai.azure.com. The search service identity needs Cognitive Services OpenAI User on it.')\nparam openAIEndpoint string\n\n@description('Name of the Azure OpenAI embedding deployment.')\nparam embeddingDeployment string = 'text-embedding-3-small'\n\n@description('Dimensions produced by the embedding model.')\nparam embeddingDimensions int = 1536\n\nextension azureaisearch with {\n  serviceName: searchServiceName\n}\n\nvar prefix = 'docs'\n\nresource dataSource 'DataSource' = {\n  name: '${prefix}-blob'\n  type: 'azureblob'\n  // A ResourceId connection string authenticates with the search service's managed identity, so it holds no secret.\n  #disable-next-line use-secure-value-for-secure-inputs\n  connectionString: 'ResourceId=${storageAccountResourceId};'\n  container: {\n    name: containerName\n  }\n  dataDeletionDetectionPolicy: {\n    type: 'NativeBlobSoftDelete'\n  }\n}\n\nresource index 'Index' = {\n  name: '${prefix}-chunks'\n  fields: [\n    {\n      name: 'chunkId'\n      type: 'Edm.String'\n      key: true\n      analyzer: 'keyword'\n      searchable: true\n    }\n    {\n      name: 'parentId'\n      type: 'Edm.String'\n      filterable: true\n    }\n    {\n      name: 'title'\n      type: 'Edm.String'\n      searchable: true\n    }\n    {\n      name: 'chunk'\n      type: 'Edm.String'\n      searchable: true\n    }\n    {\n      name: 'vector'\n      type: 'Collection(Edm.Single)'\n      searchable: true\n      dimensions: embeddingDimensions\n      vectorSearchProfile: 'default'\n    }\n  ]\n  vectorSearch: {\n    algorithms: [\n      {\n        name: 'hnsw'\n        kind: 'hnsw'\n        hnswParameters: {\n          metric: 'cosine'\n        }\n      }\n    ]\n    vectorizers: [\n      {\n        name: 'openai'\n        kind: 'azureOpenAI'\n        azureOpenAIParameters: {\n          resourceUri: openAIEndpoint\n          deploymentId: embeddingDeployment\n          modelName: embeddingDeployment\n        }\n      }\n    ]\n    profiles: [\n      {\n        name: 'default'\n        algorithm: 'hnsw'\n        vectorizer: 'openai'\n      }\n    ]\n  }\n  semantic: {\n    defaultConfiguration: 'default'\n    configurations: [\n      {\n        name: 'default'\n        prioritizedFields: {\n          titleField: {\n            fieldName: 'title'\n          }\n          prioritizedContentFields: [\n            {\n              fieldName: 'chunk'\n            }\n          ]\n        }\n      }\n    ]\n  }\n}\n\nresource skillset 'Skillset' = {\n  name: '${prefix}-skillset'\n  description: 'Chunks documents and embeds each chunk.'\n  skills: [\n    {\n      type: 'SplitSkill'\n      name: 'split'\n      context: '/document'\n      textSplitMode: 'pages'\n      maximumPageLength: 2000\n      pageOverlapLength: 200\n      inputs: [\n        {\n          name: 'text'\n          source: '/document/content'\n        }\n      ]\n      outputs: [\n        {\n          name: 'textItems'\n          targetName: 'pages'\n        }\n      ]\n    }\n    {\n      type: 'AzureOpenAIEmbeddingSkill'\n      name: 'embed'\n      context: '/document/pages/*'\n      resourceUri: openAIEndpoint\n      deploymentId: embeddingDeployment\n      modelName: embeddingDeployment\n      dimensions: embeddingDimensions\n      inputs: [\n        {\n          name: 'text'\n          source: '/document/pages/*'\n        }\n      ]\n      outputs: [\n        {\n          name: 'embedding'\n          targetName: 'vector'\n        }\n      ]\n    }\n  ]\n  indexProjections: {\n    selectors: [\n      {\n        targetIndexName: index.name\n        parentKeyFieldName: 'parentId'\n        sourceContext: '/document/pages/*'\n        mappings: [\n          {\n            name: 'chunk'\n            source: '/document/pages/*'\n          }\n          {\n            name: 'vector'\n            source: '/document/pages/*/vector'\n          }\n          {\n            name: 'title'\n            source: '/document/metadata_storage_name'\n          }\n        ]\n      }\n    ]\n    parameters: {\n      projectionMode: 'skipIndexingParentDocuments'\n    }\n  }\n}\n\nresource indexer 'Indexer' = {\n  name: '${prefix}-indexer'\n  dataSourceName: dataSource.name\n  targetIndexName: index.name\n  skillsetName: skillset.name\n  schedule: {\n    interval: 'PT2H'\n  }\n  parameters: {\n    configuration: {\n      dataToExtract: 'contentAndMetadata'\n      parsingMode: 'default'\n    }\n  }\n}\n\noutput indexName string = index.name\noutput indexerName string = indexer.name"
+    }
+  ]
+}

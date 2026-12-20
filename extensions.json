@@ -233,6 +233,35 @@
       ]
     },
     {
+      "id": "azureaisearch",
+      "displayName": "Azure AI Search",
+      "description": "Manage data plane resources in Azure AI Search services, such as indexes, synonym maps, aliases, data sources, skillsets and indexers.",
+      "communityContributed": true,
+      "repository": "https://github.com/anthony-c-martin/bicep-ext-azureaisearch",
+      "artifact": "ghcr.io/anthony-c-martin/bicep-ext-azureaisearch",
+      "publisher": "anthony-c-martin",
+      "category": "Azure",
+      "tags": [
+        "azure",
+        "search",
+        "ai",
+        "rag"
+      ],
+      "license": "MIT",
+      "samples": [
+        {
+          "title": "Index, synonym map and alias",
+          "description": "A versioned index with complex fields, synonyms and semantic ranking, behind an alias.",
+          "url": "https://github.com/anthony-c-martin/bicep-ext-azureaisearch/blob/main/samples/basic/main.bicep"
+        },
+        {
+          "title": "RAG ingestion pipeline",
+          "description": "A blob data source, vector index, chunking and embedding skillset, and scheduled indexer.",
+          "url": "https://github.com/anthony-c-martin/bicep-ext-azureaisearch/blob/main/samples/rag-pipeline/main.bicep"
+        }
+      ]
+    },
+    {
       "id": "databricks",
       "displayName": "Azure Databricks",
       "description": "Manage Azure Databricks compute, workspace and Unity Catalog resources from Bicep.",
