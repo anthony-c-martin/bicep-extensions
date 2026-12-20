@@ -7,6 +7,8 @@ import { fileURLToPath } from 'node:url';
 import * as grpc from '@grpc/grpc-js';
 import * as protoLoader from '@grpc/proto-loader';
 
+import { LocalExtensionAuthentication } from './auth.js';
+
 const PROTO_PATH = fileURLToPath(new URL('../proto/extension.proto', import.meta.url));
 
 /** Response shape of the `GetTypeFiles` RPC. */
@@ -66,6 +68,15 @@ function callWithDeadline<T>(
 
 const delay = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
 
+// grpc-js reports TLS handshake failures as UNAVAILABLE, so they are
+// recognised by their message. Retrying them cannot succeed. The patterns are
+// specific enough not to match the random socket path in connection errors.
+const TLS_FAILURE = /SSL routines|certificate|handshake/i;
+
+const AUTHENTICATION_HINT =
+  'Bicep 0.50 and later require an authenticated extension host. Extensions built with an older ' +
+  'SDK must be rebuilt and republished with an extension SDK that supports authenticated launches.';
+
 /**
  * Waits for the extension's gRPC server to accept connections. The extension
  * process creates its socket asynchronously after start-up, so `Ping` is
@@ -91,6 +102,10 @@ async function waitForConnection(
       await ping();
       return;
     } catch (error) {
+      const details = (error as grpc.ServiceError).details ?? String(error);
+      if (TLS_FAILURE.test(details)) {
+        throw new Error(`Failed to authenticate the extension: ${details}\n${AUTHENTICATION_HINT}`);
+      }
       lastError = error;
       await delay(100);
     }
@@ -114,6 +129,10 @@ export interface ExtractOptions {
  * The extension is started with `--socket`, which makes it host its gRPC server
  * on a Unix domain socket. This avoids binding a TCP port, so several
  * extensions can be inspected concurrently without port collisions.
+ *
+ * The launch follows the authenticated contract used by Bicep 0.50 and later:
+ * the extension receives a per-launch server identity over stdin and serves
+ * gRPC over mutual TLS, with both sides pinning the other's certificate.
  */
 export async function extractTypeFiles({
   binary,
@@ -124,6 +143,8 @@ export async function extractTypeFiles({
     throw new Error('Type extraction requires Unix domain sockets and does not support Windows.');
   }
 
+  // mkdtemp creates the directory accessible only to the current user (0700),
+  // which keeps other users away from the socket.
   const workingDirectory = await mkdtemp(path.join(tmpdir(), 'bicep-ext-'));
   const binaryPath = path.join(workingDirectory, 'extension.bin');
   // Socket paths are limited to ~104 characters, so keep the name short.
@@ -136,10 +157,15 @@ export async function extractTypeFiles({
     await writeFile(binaryPath, binary);
     await chmod(binaryPath, 0o755);
 
+    const authentication = await LocalExtensionAuthentication.create();
+
     child = spawn(binaryPath, ['--socket', socketPath], {
       cwd: workingDirectory,
-      stdio: ['ignore', 'pipe', 'pipe'],
+      stdio: ['pipe', 'pipe', 'pipe'],
     });
+
+    // An extension that exits early closes stdin; that is reported through `exited`.
+    child.stdin?.on('error', () => {});
 
     const output: string[] = [];
     child.stdout?.on('data', chunk => output.push(String(chunk)));
@@ -148,15 +174,39 @@ export async function extractTypeFiles({
     const spawnFailure = new Promise<never>((_, reject) => {
       child!.once('error', error => reject(new Error(`Failed to start extension: ${error.message}`)));
     });
+    // Fail as soon as the process exits rather than waiting for the startup timeout.
+    const exited = new Promise<never>((_, reject) => {
+      child!.once('exit', (code, signal) =>
+        reject(new Error(`Extension process exited before it became ready (code ${code ?? signal}).`)),
+      );
+    });
+    exited.catch(() => {});
 
     const ClientConstructor = loadClientConstructor();
     client = new ClientConstructor(
       `unix://${socketPath}`,
-      grpc.credentials.createInsecure(),
+      grpc.credentials.createSsl(
+        authentication.serverCertificatePem,
+        authentication.clientPrivateKeyPem,
+        authentication.clientCertificatePem,
+        {
+          // The certificates are self-signed and generated per launch, so the
+          // peer must present exactly the server certificate handed to it.
+          checkServerIdentity: (_host, certificate) =>
+            authentication.matchesServerCertificate(certificate.raw)
+              ? undefined
+              : new Error('The extension presented an unexpected server certificate.'),
+        },
+      ),
+      {
+        'grpc.ssl_target_name_override': 'localhost',
+        'grpc.default_authority': 'localhost',
+      },
     ) as unknown as BicepExtensionClient;
 
     try {
-      await Promise.race([waitForConnection(client, child, startupTimeoutMs), spawnFailure]);
+      await Promise.race([authentication.writeBootstrap(child.stdin!), spawnFailure, exited]);
+      await Promise.race([waitForConnection(client, child, startupTimeoutMs), spawnFailure, exited]);
     } catch (error) {
       const details = output.join('').trim();
       throw new Error(details ? `${(error as Error).message}\nExtension output:\n${details}` : String(error));

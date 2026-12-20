@@ -24,8 +24,9 @@ extensions.json ──▶ tools (refresh) ──▶ generated/*.json ──▶ t
    repository and OCI artifact path. No version is recorded — the latest released
    version is resolved from the registry.
 2. **`npm run refresh`** resolves that version, downloads the architecture-specific
-   binary layer from the artifact, runs it with `--socket`, waits for `Ping` to
-   succeed, and calls `GetTypeFiles`. The result is written to `generated/<id>.json`
+   binary layer from the artifact, runs it with `--socket`, sends it a per-launch
+   TLS identity over stdin as Bicep 0.50 and later do, waits for `Ping` to succeed
+   over mutual TLS, and calls `GetTypeFiles`. The result is written to `generated/<id>.json`
    and committed.
 3. **`npm run generate-docs`** turns the committed type data, plus the prose in
    `docs/extensions/`, into Markdown pages under `website/docs/extensions/`.

@@ -58,7 +58,7 @@ OCI artifact and version shown on the extension's page:
   },
   "implicitExtensions": [],
   "extensions": {
-    "github": "br:ghcr.io/anthony-c-martin/bicep-ext-github:0.0.1"
+    "github": "br:ghcr.io/anthony-c-martin/bicep-ext-github:0.1.0"
   }
 }
 ```

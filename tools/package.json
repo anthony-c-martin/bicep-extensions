@@ -12,7 +12,9 @@
   "dependencies": {
     "@grpc/grpc-js": "^1.12.5",
     "@grpc/proto-loader": "^0.8.1",
+    "asn1js": "^4.1.0",
     "bicep-types": "^0.6.49-g556bf5edad",
+    "pkijs": "^4.0.1",
     "semver": "^7.6.3",
     "tar": "^7.4.3"
   },

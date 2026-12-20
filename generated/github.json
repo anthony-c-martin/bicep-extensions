@@ -1,12 +1,12 @@
 {
   "id": "github",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "artifact": "ghcr.io/anthony-c-martin/bicep-ext-github",
-  "digest": "sha256:c33e2dca656dd3bb5eaecfbe5022eef0867d035c547c33989e555e9bf40822ad",
-  "extractedAt": "2026-08-23T03:24:48.168Z",
+  "digest": "sha256:f8c202a1694a657e990cc26201e7eb2bae54ddcc156a729a48341f498965f263",
+  "extractedAt": "2026-12-20T08:32:24.325Z",
   "settings": {
     "name": "github",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "isSingleton": true,
     "isPreview": false,
     "isDeprecated": false,

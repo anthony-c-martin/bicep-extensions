@@ -50,9 +50,13 @@ During a deployment, Bicep:
 
 1. downloads the extension from its registry and starts it as a child process,
    passing `--socket`, `--pipe` or `--http` to say how to communicate;
-2. calls `Ping` until the extension answers, since the server takes a moment to
+2. from Bicep 0.50, writes a per-launch TLS identity to the extension's stdin, so
+   the two sides can
+   [authenticate each other](https://github.com/Azure/bicep/blob/main/docs/experimental/local-deploy.md#authenticated-extension-hosts)
+   over mutual TLS;
+3. calls `Ping` until the extension answers, since the server takes a moment to
    start listening; then
-3. calls `Get`, `CreateOrUpdate` or `Delete` for each resource in the file.
+4. calls `Get`, `CreateOrUpdate` or `Delete` for each resource in the file.
 
 ## Building one in C\#
 
