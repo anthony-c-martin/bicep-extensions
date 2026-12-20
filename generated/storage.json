@@ -1,12 +1,12 @@
 {
   "id": "storage",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "artifact": "ghcr.io/anthony-c-martin/bicep-ext-storage",
-  "digest": "sha256:774c3f8df2b18947140f2439851b78506abd013f062c63e76d46ed2647e644df",
-  "extractedAt": "2026-08-23T03:25:33.986Z",
+  "digest": "sha256:05bda19d35687cc6fbad08a29a9ca1ec8c77206d01e580ab3e65b7042e9455af",
+  "extractedAt": "2026-12-20T08:45:35.112Z",
   "settings": {
     "name": "storage",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "isSingleton": true,
     "isPreview": false,
     "isDeprecated": false,

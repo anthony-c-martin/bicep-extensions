@@ -1,12 +1,12 @@
 {
   "id": "helm",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "artifact": "ghcr.io/anthony-c-martin/bicep-ext-helm",
-  "digest": "sha256:5631254404f2b4a4d3b2591207289716d9d96f5e614405263507c2a4d91f7941",
-  "extractedAt": "2026-08-23T03:21:38.685Z",
+  "digest": "sha256:92fac4a7b35ac4e97724c74333dc3c790c506ad129b2a269b7de72ec5c2944d8",
+  "extractedAt": "2026-12-20T08:45:27.189Z",
   "settings": {
     "name": "helm",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "isSingleton": true,
     "isPreview": false,
     "isDeprecated": false,

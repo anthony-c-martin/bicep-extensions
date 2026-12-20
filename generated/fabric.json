@@ -1,12 +1,12 @@
 {
   "id": "fabric",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "artifact": "ghcr.io/anthony-c-martin/bicep-ext-fabric",
-  "digest": "sha256:3628810ab87b0205db2b5bb23c99f0134882a84b9eb64602feabc68ca801b59a",
-  "extractedAt": "2026-08-23T03:25:51.371Z",
+  "digest": "sha256:83010d7d60229f909c2861a931ca3f28217e3ad7f63062a9e8130cb8d198cc3e",
+  "extractedAt": "2026-12-20T08:45:39.080Z",
   "settings": {
     "name": "fabric",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "isSingleton": true,
     "isPreview": false,
     "isDeprecated": false,
